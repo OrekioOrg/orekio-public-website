@@ -1,6 +1,6 @@
 import type { Segment } from "../segment";
 import { ANALYTICS } from "../../integrations";
-import { OFFERS, VAT_PERCENT, eurEn as eur, exclVat } from "../../offers";
+import { OFFERS, eurEn as eur } from "../../offers";
 import { assistantEn } from "./assistant/en";
 import { faqEn } from "./faq/en";
 import type { Dictionary } from "./fr";
@@ -393,7 +393,7 @@ export const en: Dictionary = {
   pricing: {
     pageTitle: "Pricing",
     metaDescription:
-      `Zelai: ${eur(OFFERS.zelai.month)} per month incl. VAT, up to ${OFFERS.zelai.maxPatients} patients. Mendi: ${eur(OFFERS.mendi.month)} per month incl. VAT, unlimited patients. Founders, the first ${OFFERS.founders.seats} sign-ups: ${eur(OFFERS.founders.zelai.month)} and ${eur(OFFERS.founders.mendi.month)} per month incl. VAT for life, ${OFFERS.founders.freeMonths} months free.`,
+      `Zelai: ${eur(OFFERS.zelai.month)} per month, up to ${OFFERS.zelai.maxPatients} patients. Mendi: ${eur(OFFERS.mendi.month)} per month, unlimited patients. Founders, the first ${OFFERS.founders.seats} sign-ups: ${eur(OFFERS.founders.zelai.month)} and ${eur(OFFERS.founders.mendi.month)} per month for life, ${OFFERS.founders.freeMonths} months free.`,
     metaDescriptionProvisional:
       `Two plans with identical content, Zelai up to ${OFFERS.zelai.maxPatients} patients and Mendi unlimited, plus a Founders offer for the first ${OFFERS.founders.seats} sign-ups, ${OFFERS.founders.freeMonths} months free.`,
     eyebrow: "Pricing",
@@ -402,30 +402,28 @@ export const en: Dictionary = {
         name: "Zelai",
         theme: "zelai",
         price: eur(OFFERS.zelai.month),
-        period: "incl. VAT / month",
-        priceExclVat: `${eur(exclVat(OFFERS.zelai.month))} excl. VAT / month`,
+        period: "/ month",
         features: [
           `Up to ${OFFERS.zelai.maxPatients} followed patients`,
           "Every module and scale",
         ],
         note: {
           label: "Founders:",
-          text: `${eur(OFFERS.founders.zelai.month)} incl. VAT / month for life (${eur(exclVat(OFFERS.founders.zelai.month))} excl. VAT), ${OFFERS.founders.seats} seats`,
+          text: `${eur(OFFERS.founders.zelai.month)} / month for life, ${OFFERS.founders.seats} seats`,
         },
       },
       {
         name: "Mendi",
         theme: "mendi",
         price: eur(OFFERS.mendi.month),
-        period: "incl. VAT / month",
-        priceExclVat: `${eur(exclVat(OFFERS.mendi.month))} excl. VAT / month`,
+        period: "/ month",
         features: [
           "Unlimited followed patients",
           "Every module and scale",
         ],
         note: {
           label: "Founders:",
-          text: `${eur(OFFERS.founders.mendi.month)} incl. VAT / month for life (${eur(exclVat(OFFERS.founders.mendi.month))} excl. VAT), ${OFFERS.founders.seats} seats`,
+          text: `${eur(OFFERS.founders.mendi.month)} / month for life, ${OFFERS.founders.seats} seats`,
         },
       },
     ],
@@ -436,11 +434,11 @@ export const en: Dictionary = {
       },
       {
         label: "Zelai and Mendi",
-        text: `The same product: only the number of followed patients changes, and pausing a follow-up frees its place. No commitment, cancel at any time. Or yearly, with one month free: ${eur(OFFERS.zelai.year)} incl. VAT for Zelai, ${eur(OFFERS.mendi.year)} incl. VAT for Mendi. Zelai is Basque for “meadow”, Mendi for “mountain”.`,
+        text: `The same product: only the number of followed patients changes, and pausing a follow-up frees its place. No commitment, cancel at any time. Or yearly, with one month free: ${eur(OFFERS.zelai.year)} for Zelai, ${eur(OFFERS.mendi.year)} for Mendi. Zelai is Basque for “meadow”, Mendi for “mountain”.`,
       },
       {
         label: "Founders",
-        text: `For the first ${OFFERS.founders.seats} sign-ups, on both Zelai and Mendi. Rate kept for life from the first payment, monthly or yearly (${eur(OFFERS.founders.zelai.year)} incl. VAT for Zelai, ${eur(OFFERS.founders.mendi.year)} incl. VAT for Mendi), with a direct channel to the team. If you have not subscribed by the end of the ${OFFERS.founders.freeMonths} months, the rate stays reserved for ${OFFERS.founders.graceDays} days, then it is lost for good. It applies to a single practitioner: adding a seat moves the subscription to the public rate.`,
+        text: `For the first ${OFFERS.founders.seats} sign-ups, on both Zelai and Mendi. Rate kept for life from the first payment, monthly or yearly (${eur(OFFERS.founders.zelai.year)} for Zelai, ${eur(OFFERS.founders.mendi.year)} for Mendi), with a direct channel to the team. If you have not subscribed by the end of the ${OFFERS.founders.freeMonths} months, the rate stays reserved for ${OFFERS.founders.graceDays} days, then it is lost for good. It applies to a single practitioner: adding a seat moves the subscription to the public rate.`,
       },
       {
         label: "Referral",
@@ -459,7 +457,7 @@ export const en: Dictionary = {
     },
     subscribeButton: "Try for free",
     footerNote: [
-      `Prices include VAT (${VAT_PERCENT}%). Do you represent an organisation? `,
+      "VAT not applicable, article 293 B of the French General Tax Code. Do you represent an organisation? ",
       { href: "/en/contact", text: "Write to us" },
       ": we call you back within 7 working days. Other questions about the plans are in the ",
       { href: "/en/faq#section-pricing", text: "FAQ" },
@@ -887,7 +885,7 @@ export const en: Dictionary = {
           [
             "Practitioners access the service by subscription (see the ",
             { href: "/en/pricing", text: "Pricing" },
-            " page). The service is offered to them as professionals.",
+            " page). The service is offered to them as professionals. Prices carry no VAT: VAT not applicable, article 293 B of the French General Tax Code.",
           ],
           [
             "Patients do not sign up alone: they access the service on their practitioner's invitation, free of charge. They can stop sharing their entries at any time. The safety plan built together and the consultation notebook remain visible to the practitioner.",

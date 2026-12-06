@@ -93,9 +93,6 @@ export function PlanCard({
             {plan.period}
           </span>
         </p>
-        <p className={`mt-1.5 text-[14px] ${theme.secondary}`}>
-          <BlurredPrices text={plan.priceExclVat} />
-        </p>
 
         <div className={`my-5 h-px ${theme.divider}`} />
 

@@ -1,4 +1,4 @@
-import { OFFERS, VAT_PERCENT, eurFr as eur } from "../../../offers";
+import { OFFERS, eurFr as eur } from "../../../offers";
 import type { FaqCopy } from "./types";
 
 const { zelai, mendi, founders } = OFFERS;
@@ -338,8 +338,8 @@ export const faqFr: FaqCopy = {
           id: "price",
           question: "Combien coûte Orekio ?",
           answer: [
-            [`Zelai : ${eur(zelai.month)} TTC par mois, jusqu'à ${zelai.maxPatients} patients suivis. Mendi : ${eur(mendi.month)} TTC par mois, patients illimités. Les deux offres donnent accès à tous les modules et échelles.`],
-            [`À l'année, un mois est offert : ${eur(zelai.year)} TTC pour Zelai, ${eur(mendi.year)} TTC pour Mendi. La TVA de ${VAT_PERCENT} % est incluse.`],
+            [`Zelai : ${eur(zelai.month)} par mois, jusqu'à ${zelai.maxPatients} patients suivis. Mendi : ${eur(mendi.month)} par mois, patients illimités. Les deux offres donnent accès à tous les modules et échelles.`],
+            [`À l'année, un mois est offert : ${eur(zelai.year)} pour Zelai, ${eur(mendi.year)} pour Mendi. TVA non applicable, art. 293 B du CGI.`],
           ],
         },
         {
@@ -354,7 +354,7 @@ export const faqFr: FaqCopy = {
           id: "founders",
           question: "Qu'est-ce que le tarif Fondateurs ?",
           answer: [
-            [`Un tarif réservé aux ${founders.seats} premiers inscrits : ${eur(founders.zelai.month)} TTC par mois sur Zelai et ${eur(founders.mendi.month)} sur Mendi, ou ${eur(founders.zelai.year)} et ${eur(founders.mendi.year)} à l'année. Il est acquis à vie dès le premier paiement, avec un canal direct avec l'équipe.`],
+            [`Un tarif réservé aux ${founders.seats} premiers inscrits : ${eur(founders.zelai.month)} par mois sur Zelai et ${eur(founders.mendi.month)} sur Mendi, ou ${eur(founders.zelai.year)} et ${eur(founders.mendi.year)} à l'année. Il est acquis à vie dès le premier paiement, avec un canal direct avec l'équipe.`],
             [`Sans abonnement à la fin des ${founders.freeMonths} mois, il reste réservé ${founders.graceDays} jours, puis il est perdu. Il vaut pour un seul praticien.`],
           ],
         },

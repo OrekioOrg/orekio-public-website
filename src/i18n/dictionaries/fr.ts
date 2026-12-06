@@ -1,6 +1,6 @@
 import type { Segment } from "../segment";
 import { ANALYTICS } from "../../integrations";
-import { OFFERS, VAT_PERCENT, eurFr as eur, exclVat } from "../../offers";
+import { OFFERS, eurFr as eur } from "../../offers";
 import { assistantFr } from "./assistant/fr";
 import { faqFr } from "./faq/fr";
 
@@ -10,7 +10,6 @@ export interface PricingPlan {
   theme: "zelai" | "mendi";
   price: string;
   period: string;
-  priceExclVat: string;
   features: string[];
   note: { label: string; text: string };
 }
@@ -403,7 +402,7 @@ export const fr = {
   pricing: {
     pageTitle: "Tarifs",
     metaDescription:
-      `Zelai : ${eur(OFFERS.zelai.month)} TTC par mois, jusqu'à ${OFFERS.zelai.maxPatients} patients. Mendi : ${eur(OFFERS.mendi.month)} TTC par mois, patients illimités. Fondateurs, les ${OFFERS.founders.seats} premiers inscrits : ${eur(OFFERS.founders.zelai.month)} et ${eur(OFFERS.founders.mendi.month)} TTC par mois à vie, ${OFFERS.founders.freeMonths} mois gratuits.`,
+      `Zelai : ${eur(OFFERS.zelai.month)} par mois, jusqu'à ${OFFERS.zelai.maxPatients} patients. Mendi : ${eur(OFFERS.mendi.month)} par mois, patients illimités. Fondateurs, les ${OFFERS.founders.seats} premiers inscrits : ${eur(OFFERS.founders.zelai.month)} et ${eur(OFFERS.founders.mendi.month)} par mois à vie, ${OFFERS.founders.freeMonths} mois gratuits.`,
     metaDescriptionProvisional:
       `Deux offres au contenu identique, Zelai jusqu'à ${OFFERS.zelai.maxPatients} patients et Mendi illimité, et une offre Fondateurs pour les ${OFFERS.founders.seats} premiers inscrits, ${OFFERS.founders.freeMonths} mois gratuits.`,
     eyebrow: "Tarifs",
@@ -412,30 +411,28 @@ export const fr = {
         name: "Zelai",
         theme: "zelai",
         price: eur(OFFERS.zelai.month),
-        period: "TTC / mois",
-        priceExclVat: `${eur(exclVat(OFFERS.zelai.month))} HT / mois`,
+        period: "/ mois",
         features: [
           `Jusqu'à ${OFFERS.zelai.maxPatients} patients suivis`,
           "Tous les modules et échelles",
         ],
         note: {
           label: "Fondateurs :",
-          text: `${eur(OFFERS.founders.zelai.month)} TTC / mois à vie (${eur(exclVat(OFFERS.founders.zelai.month))} HT), ${OFFERS.founders.seats} places`,
+          text: `${eur(OFFERS.founders.zelai.month)} / mois à vie, ${OFFERS.founders.seats} places`,
         },
       },
       {
         name: "Mendi",
         theme: "mendi",
         price: eur(OFFERS.mendi.month),
-        period: "TTC / mois",
-        priceExclVat: `${eur(exclVat(OFFERS.mendi.month))} HT / mois`,
+        period: "/ mois",
         features: [
           "Patients suivis illimités",
           "Tous les modules et échelles",
         ],
         note: {
           label: "Fondateurs :",
-          text: `${eur(OFFERS.founders.mendi.month)} TTC / mois à vie (${eur(exclVat(OFFERS.founders.mendi.month))} HT), ${OFFERS.founders.seats} places`,
+          text: `${eur(OFFERS.founders.mendi.month)} / mois à vie, ${OFFERS.founders.seats} places`,
         },
       },
     ] as PricingPlan[],
@@ -446,11 +443,11 @@ export const fr = {
       },
       {
         label: "Zelai et Mendi",
-        text: `Le même produit : seul le nombre de patients suivis change, et un suivi mis en pause libère sa place. Sans engagement, résiliables à tout moment. Ou à l'année, un mois offert : ${eur(OFFERS.zelai.year)} TTC pour Zelai, ${eur(OFFERS.mendi.year)} TTC pour Mendi. Zelai signifie « prairie » en basque, Mendi « montagne ».`,
+        text: `Le même produit : seul le nombre de patients suivis change, et un suivi mis en pause libère sa place. Sans engagement, résiliables à tout moment. Ou à l'année, un mois offert : ${eur(OFFERS.zelai.year)} pour Zelai, ${eur(OFFERS.mendi.year)} pour Mendi. Zelai signifie « prairie » en basque, Mendi « montagne ».`,
       },
       {
         label: "Fondateurs",
-        text: `Pour les ${OFFERS.founders.seats} premiers inscrits, sur Zelai comme sur Mendi. Tarif acquis à vie dès le premier paiement, au mois ou à l'année (${eur(OFFERS.founders.zelai.year)} TTC pour Zelai, ${eur(OFFERS.founders.mendi.year)} TTC pour Mendi), avec un canal direct avec l'équipe. Sans abonnement à la fin des ${OFFERS.founders.freeMonths} mois, le tarif reste réservé ${OFFERS.founders.graceDays} jours, puis il est perdu définitivement. Il vaut pour un seul praticien : ajouter un siège fait passer au tarif public.`,
+        text: `Pour les ${OFFERS.founders.seats} premiers inscrits, sur Zelai comme sur Mendi. Tarif acquis à vie dès le premier paiement, au mois ou à l'année (${eur(OFFERS.founders.zelai.year)} pour Zelai, ${eur(OFFERS.founders.mendi.year)} pour Mendi), avec un canal direct avec l'équipe. Sans abonnement à la fin des ${OFFERS.founders.freeMonths} mois, le tarif reste réservé ${OFFERS.founders.graceDays} jours, puis il est perdu définitivement. Il vaut pour un seul praticien : ajouter un siège fait passer au tarif public.`,
       },
       {
         label: "Parrainage",
@@ -469,7 +466,7 @@ export const fr = {
     },
     subscribeButton: "Essayer gratuitement",
     footerNote: [
-      `Prix TTC, TVA de ${VAT_PERCENT} % incluse. Vous représentez une structure ? `,
+      "TVA non applicable, art. 293 B du CGI. Vous représentez une structure ? ",
       { href: "/fr/contact", text: "Écrivez-nous" },
       " : nous vous rappelons sous 7 jours ouvrés. Les autres questions sur les offres sont dans la ",
       { href: "/fr/faq#section-pricing", text: "FAQ" },
@@ -898,7 +895,7 @@ export const fr = {
           [
             "Le praticien accède au service sur abonnement (voir la page ",
             { href: "/fr/tarifs", text: "Tarifs" },
-            "). Le service s'adresse à lui en tant que professionnel.",
+            "). Le service s'adresse à lui en tant que professionnel. Les prix s'entendent sans TVA : TVA non applicable, art. 293 B du CGI.",
           ],
           [
             "Le patient ne s'inscrit pas seul : il accède au service sur invitation de son praticien, sans frais. Il peut arrêter à tout moment le partage de ses saisies. Le plan de sécurité construit à deux et le carnet de consultation restent visibles du praticien.",
