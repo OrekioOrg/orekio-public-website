@@ -1,0 +1,3 @@
+# orekio.fr -> pamoio.com, chemin conservé (déployé sur l'hébergement OVH orekiow via Git)
+RewriteEngine On
+RewriteRule ^(.*)$ https://pamoio.com/$1 [R=301,L]
