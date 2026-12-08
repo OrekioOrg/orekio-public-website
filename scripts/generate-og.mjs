@@ -38,7 +38,7 @@ const res = new ImageResponse(
         box({ fontSize: 28, color: "#cfeae7", maxWidth: 940 },
           "Un carnet de bord numérique : Orekio affiche, le praticien interprète."),
       ]),
-      box({ display: "flex", alignItems: "center", gap: 14, fontSize: 26, color: "#6bc9bf" }, "orekio.fr"),
+      box({ display: "flex", alignItems: "center", gap: 14, fontSize: 26, color: "#6bc9bf" }, "pamoio.com"),
     ],
   ),
   { width: 1200, height: 630 },
