@@ -56,9 +56,9 @@ export const HOME_VIDEO: Partial<
 > = {
   // Sous-titres français incrustés.
   fr: {
-    src: "/video/orekio-presentation.mp4",
-    poster: "/video/orekio-presentation.jpg",
-    uploadDate: "2026-11-26",
+    src: "/video/pamoio-presentation.mp4",
+    poster: "/video/pamoio-presentation.jpg",
+    uploadDate: "2026-12-08",
     duration: "PT1M2S",
   },
 };
