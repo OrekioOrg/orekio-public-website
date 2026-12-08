@@ -38,7 +38,7 @@ export function organizationSchema(dict: Dictionary) {
     logo: LOGO,
     image: `${SITE_URL}/og.png`,
     description: dict.meta.description,
-    email: "contact@orekio.app",
+    email: "contact@pamoio.com",
     address: { "@type": "PostalAddress", ...COMPANY.address },
     identifier: {
       "@type": "PropertyValue",
@@ -64,7 +64,7 @@ export function websiteSchema(lang: Locale, dict: Dictionary) {
 
 /**
  * SoftwareApplication node for the home page, lets Google understand
- * Orekio is a product, with its category, platform and pricing tiers.
+ * Pamoio is a product, with its category, platform and pricing tiers.
  */
 export function softwareApplicationSchema(lang: Locale, dict: Dictionary) {
   const pricingUrl = `${SITE_URL}${pathTo(lang, "pricing")}`;

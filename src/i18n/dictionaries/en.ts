@@ -6,8 +6,8 @@ import { faqEn } from "./faq/en";
 import type { Dictionary } from "./fr";
 
 const email: Segment = {
-  href: "mailto:contact@orekio.app",
-  text: "contact@orekio.app",
+  href: "mailto:contact@pamoio.com",
+  text: "contact@pamoio.com",
   external: true,
 };
 
@@ -15,9 +15,9 @@ export const en: Dictionary = {
   assistantPage: assistantEn,
   faqPage: faqEn,
   meta: {
-    title: "Orekio, therapeutic support between appointments",
+    title: "Pamoio, therapeutic support between appointments",
     description:
-      "Your digital therapeutic toolkit, between appointments: sleep diary, PHQ-9, safety plan, and a library of tools to choose for each patient. A digital logbook: Orekio displays, the practitioner interprets.",
+      "Your digital therapeutic toolkit, between appointments: sleep diary, PHQ-9, safety plan, and a library of tools to choose for each patient. A digital logbook: Pamoio displays, the practitioner interprets.",
   },
 
   nav: {
@@ -33,9 +33,9 @@ export const en: Dictionary = {
   },
 
   footer: {
-    tagline: "Orekio, your digital therapeutic toolkit",
+    tagline: "Pamoio, your digital therapeutic toolkit",
     disclaimer:
-      "Orekio is designed as a digital logbook, not as a medical device. Data is displayed as entered: its interpretation, like any clinical decision, rests with the practitioner.",
+      "Pamoio is designed as a digital logbook, not as a medical device. Data is displayed as entered: its interpretation, like any clinical decision, rests with the practitioner.",
     legalNotice: "Legal notice",
     privacy: "Privacy",
     terms: "Terms",
@@ -63,8 +63,8 @@ export const en: Dictionary = {
       eyebrow: "How it works",
       title: "Three steps, from one consultation to the next.",
       description:
-        "For psychologists, psychiatrists, advanced practice nurses, nurses and general practitioners. Orekio is not a self-help app: it is a shared tool, with a single subscription, yours.",
-      videoTitle: "Orekio in one minute",
+        "For psychologists, psychiatrists, advanced practice nurses, nurses and general practitioners. Pamoio is not a self-help app: it is a shared tool, with a single subscription, yours.",
+      videoTitle: "Pamoio in one minute",
       videoDescription:
         "The tools you choose, what your patient does with them between appointments, and what you find to go over together.",
       steps: [
@@ -78,7 +78,7 @@ export const en: Dictionary = {
         },
         {
           title: "You go over them together",
-          text: "Their entries wait for you, dated and exactly as they made them. Orekio shows, you interpret.",
+          text: "Their entries wait for you, dated and exactly as they made them. Pamoio shows, you interpret.",
         },
       ],
     },
@@ -113,7 +113,7 @@ export const en: Dictionary = {
       },
     ],
     manifesto: {
-      eyebrow: "What Orekio will never do",
+      eyebrow: "What Pamoio will never do",
       text: "Data is displayed as entered. Its interpretation, like any clinical decision, rests with the practitioner.",
     },
     trust: {
@@ -124,7 +124,7 @@ export const en: Dictionary = {
         },
         {
           title: "HDS hosting in preparation",
-          text: "Orekio is moving to a certified Health Data Host. The current hosting is not certified yet.",
+          text: "Pamoio is moving to a certified Health Data Host. The current hosting is not certified yet.",
         },
       ],
       link: "Data and security in detail",
@@ -135,7 +135,7 @@ export const en: Dictionary = {
       more: "Do you have more questions?",
       link: "See the full FAQ",
     },
-    ctaSectionTitle: "Ready to try Orekio with your patients?",
+    ctaSectionTitle: "Ready to try Pamoio with your patients?",
     ctaSectionDescription:
       `${OFFERS.founders.freeMonths} months free and a founders' rate, reserved for the first ${OFFERS.founders.seats} sign-ups.`,
     ctaSectionButton: "Try it free",
@@ -158,7 +158,7 @@ export const en: Dictionary = {
     eyebrow: "Features",
     heading: "What you can hand over to your patient.",
     description:
-      "You have a library of tools. According to the diagnosis and the stage of care, you open for each patient the ones that suit them, from your web space; they find them on their phone. Every module displays raw data: Orekio shows it, you interpret it.",
+      "You have a library of tools. According to the diagnosis and the stage of care, you open for each patient the ones that suit them, from your web space; they find them on their phone. Every module displays raw data: Pamoio shows it, you interpret it.",
     categories: [
       {
         title: "Practise",
@@ -468,20 +468,20 @@ export const en: Dictionary = {
   about: {
     pageTitle: "About",
     metaDescription:
-      "Orekio is a digital logbook supporting the relationship between a practitioner and their patient, between appointments.",
+      "Pamoio is a digital logbook supporting the relationship between a practitioner and their patient, between appointments.",
     eyebrow: "About",
-    heading: "Orekio was born in consultation.",
+    heading: "Pamoio was born in consultation.",
     paragraph1:
-      "Every practitioner knows the scene. An exercise sheet handed over at the end of an appointment, a photocopied sleep diary, a questionnaire to bring back. At the next appointment, the sheet stayed in a drawer, or comes back half filled in, and what happened is rebuilt from memory. Orekio started there: putting the everyday tools of psychiatry and psychology on the patient's phone. They use them between two appointments, and you go over them together at the next appointment, in private practice as in hospital.",
+      "Every practitioner knows the scene. An exercise sheet handed over at the end of an appointment, a photocopied sleep diary, a questionnaire to bring back. At the next appointment, the sheet stayed in a drawer, or comes back half filled in, and what happened is rebuilt from memory. Pamoio started there: putting the everyday tools of psychiatry and psychology on the patient's phone. They use them between two appointments, and you go over them together at the next appointment, in private practice as in hospital.",
     paragraph2:
-      "You invite your patient by email, then open access to the tools one by one, as the consultation requires: sleep diary, Beck's thought records, PHQ-9, safety plan, and many more. They use them from their phone, even offline. What they write waits for you at the next appointment, as it is. Orekio shows it, the clinical reading remains yours.",
+      "You invite your patient by email, then open access to the tools one by one, as the consultation requires: sleep diary, Beck's thought records, PHQ-9, safety plan, and many more. They use them from their phone, even offline. What they write waits for you at the next appointment, as it is. Pamoio shows it, the clinical reading remains yours.",
     paragraph3:
-      "Orekio is built by two people: an advanced practice nurse in psychiatry, who makes the clinical choices, and a developer, who builds the product. Orekio sells no data and shows no advertising.",
+      "Pamoio is built by two people: an advanced practice nurse in psychiatry, who makes the clinical choices, and a developer, who builds the product. Pamoio sells no data and shows no advertising.",
     boxTitle: "A logbook, not a medical device",
     boxText:
-      "Orekio is designed as a digital logbook, not as a medical device. The app only displays: a raw figure, a neutral history, a score without interpretation. No threshold, no signal, no comparison to a norm. The clinical reading belongs to you.",
+      "Pamoio is designed as a digital logbook, not as a medical device. The app only displays: a raw figure, a neutral history, a score without interpretation. No threshold, no signal, no comparison to a norm. The clinical reading belongs to you.",
     paragraph4:
-      "Your patients' entries are health data within the meaning of Article 9 of the GDPR. The patient can stop sharing them, and can request the export or erasure of their data at any time. Orekio is moving to hosting certified for health data (HDS): the move is being prepared, and the current hosting is not certified yet.",
+      "Your patients' entries are health data within the meaning of Article 9 of the GDPR. The patient can stop sharing them, and can request the export or erasure of their data at any time. Pamoio is moving to hosting certified for health data (HDS): the move is being prepared, and the current hosting is not certified yet.",
   },
 
   demo: {
@@ -532,7 +532,7 @@ export const en: Dictionary = {
         },
         {
           title: "No sale, no advertising",
-          text: "Orekio sells no data, shows no advertising and does not send the AI assistant any of your patients' data of its own accord.",
+          text: "Pamoio sells no data, shows no advertising and does not send the AI assistant any of your patients' data of its own accord.",
         },
       ],
     },
@@ -609,17 +609,17 @@ export const en: Dictionary = {
 
   contact: {
     pageTitle: "Contact",
-    metaDescription: "Contact the Orekio team for any question or a demo.",
+    metaDescription: "Contact the Pamoio team for any question or a demo.",
     eyebrow: "Contact",
     heading: "A question, or would you like a demo?",
     description: [
-      "Write to us in one line: your profession, and what you expect from Orekio. We answer personally. To start right away, sign up on ",
+      "Write to us in one line: your profession, and what you expect from Pamoio. We answer personally. To start right away, sign up on ",
       { href: "https://orekio.app", text: "orekio.app", external: true },
       ". Many answers are already in the ",
       { href: "/en/faq", text: "FAQ" },
       ".",
     ] as Segment[],
-    email: "contact@orekio.app",
+    email: "contact@pamoio.com",
   },
 
   notFound: {
@@ -632,11 +632,11 @@ export const en: Dictionary = {
   blog: {
     pageTitle: "Blog",
     metaDescription:
-      "The Orekio blog: tools explained to practitioners, what the literature says, and what Orekio does with them.",
+      "The Pamoio blog: tools explained to practitioners, what the literature says, and what Pamoio does with them.",
     eyebrow: "Blog",
     heading: "Tools, explained to the practitioners who hand them over.",
     intro:
-      "Each article describes a tool, what the literature says about it, and what Orekio does with it. With sources.",
+      "Each article describes a tool, what the literature says about it, and what Pamoio does with it. With sources.",
     empty: "The first articles are coming soon.",
     readMore: "Read the article →",
     by: "By",
@@ -654,7 +654,7 @@ export const en: Dictionary = {
 
   mentionsLegales: {
     pageTitle: "Legal notice",
-    metaDescription: "Legal notice for the Orekio website.",
+    metaDescription: "Legal notice for the Pamoio website.",
     eyebrow: "Legal notice",
     heading: "Legal notice",
     sections: [
@@ -662,6 +662,7 @@ export const en: Dictionary = {
         heading: "Website publisher",
         lines: [
           ["OREKIO, a French simplified joint-stock company (SAS) with share capital of €500"],
+          ["Trading name: Pamoio"],
           ["Registered office: 101 rue Gabriel Péri, bâtiment C, 94270 Le Kremlin-Bicêtre, France"],
           ["Registered with the Créteil Trade and Companies Register (RCS) under number 130 344 369"],
           ["Publication director: Guillaume Zarb, President"],
@@ -683,7 +684,7 @@ export const en: Dictionary = {
         heading: "Intellectual property",
         lines: [
           [
-            "All content on this site (text, logos, trademarks, graphics) is the property of Orekio, unless otherwise stated, and may not be reproduced without prior authorization.",
+            "All content on this site (text, logos, trademarks, graphics) is the property of Pamoio, unless otherwise stated, and may not be reproduced without prior authorization.",
           ],
         ] as Segment[][],
       },
@@ -703,7 +704,7 @@ export const en: Dictionary = {
   confidentialite: {
     pageTitle: "Privacy",
     metaDescription:
-      "How Orekio collects, uses, and protects its users' personal and health data.",
+      "How Pamoio collects, uses, and protects its users' personal and health data.",
     eyebrow: "Privacy",
     heading: "Privacy policy",
     sections: [
@@ -711,10 +712,10 @@ export const en: Dictionary = {
         heading: "Who is responsible for the data",
         lines: [
           [
-            "For patient data (identity, entries, practitioner notes, consultation notebook), the practitioner is the data controller: they decide to open a follow-up and which tools to provide. Orekio acts as their processor, within the meaning of Article 28 of the GDPR: it processes this data on their behalf and on their instructions.",
+            "For patient data (identity, entries, practitioner notes, consultation notebook), the practitioner is the data controller: they decide to open a follow-up and which tools to provide. Pamoio acts as their processor, within the meaning of Article 28 of the GDPR: it processes this data on their behalf and on their instructions.",
           ],
           [
-            "For the practitioner's account and subscription, requests sent to the team and the pamoio.com website, Orekio is the data controller.",
+            "For the practitioner's account and subscription, requests sent to the team and the pamoio.com website, Pamoio is the data controller.",
           ],
           [
             "For any question, contact: ",
@@ -780,7 +781,7 @@ export const en: Dictionary = {
         heading: "Processors",
         lines: [
           [
-            "Orekio relies on the following providers, each for a specific task:",
+            "Pamoio relies on the following providers, each for a specific task:",
           ],
           [
             "Supabase: database, authentication and profile pictures (Paris).",
@@ -806,16 +807,16 @@ export const en: Dictionary = {
         heading: "Practitioner AI assistant",
         lines: [
           [
-            "In the web app, practitioners can ask an AI assistant questions about using Orekio. The assistant relies on a model from Anthropic, acting as a processor. It is for practitioners only: the patient app has none.",
+            "In the web app, practitioners can ask an AI assistant questions about using Pamoio. The assistant relies on a model from Anthropic, acting as a processor. It is for practitioners only: the patient app has none.",
           ],
           [
-            "Orekio does not itself send the AI any data about patients: no name, entries, scores or notes. When the practitioner asks for information about a patient, Orekio reads and displays it; it never goes to the model. The model receives the user guide, the catalogue of modules and fields, the name of the open screen, the module on display, whether a record is open (without saying which), today's date, and the questions in the conversation. A second Anthropic model checks the question and any free-text answer before display. The names of patients and invitees that Orekio recognises, and any email address, are removed from questions before sending. The rest goes out as written: a clinical situation described in plain words, or a single name typed in lower case, misspelled or not on the list, is not recognised. The practitioner is asked not to write patient data in their questions, apart from the full name or alias to prepare an action.",
+            "Pamoio does not itself send the AI any data about patients: no name, entries, scores or notes. When the practitioner asks for information about a patient, Pamoio reads and displays it; it never goes to the model. The model receives the user guide, the catalogue of modules and fields, the name of the open screen, the module on display, whether a record is open (without saying which), today's date, and the questions in the conversation. A second Anthropic model checks the question and any free-text answer before display. The names of patients and invitees that Pamoio recognises, and any email address, are removed from questions before sending. The rest goes out as written: a clinical situation described in plain words, or a single name typed in lower case, misspelled or not on the list, is not recognised. The practitioner is asked not to write patient data in their questions, apart from the full name or alias to prepare an action.",
           ],
           [
-            "Anthropic is located in the United States. The transfer is governed by the European Commission's standard contractual clauses, included in its data processing agreement. Anthropic has confirmed that it applies zero data retention to Orekio: requests and responses are not kept once the response is returned, and are not used to train its models. Anthropic provides two exceptions: a legal obligation, and abuse prevention, for which flagged content may be kept for up to two years and the results of its safety checks are retained.",
+            "Anthropic is located in the United States. The transfer is governed by the European Commission's standard contractual clauses, included in its data processing agreement. Anthropic has confirmed that it applies zero data retention to Pamoio: requests and responses are not kept once the response is returned, and are not used to train its models. Anthropic provides two exceptions: a legal obligation, and abuse prevention, for which flagged content may be kept for up to two years and the results of its safety checks are retained.",
           ],
           [
-            "Orekio keeps neither questions nor answers: the conversation exists only in the practitioner's browser and is cleared when they close the assistant window. For 13 months, with no text, Orekio keeps the number of questions per practitioner, their cost, a conversation identifier, the type and subject of each answer (closed lists) and the practitioner's feedback. If the practitioner chooses to report a question left unanswered, its text is passed to the team as a support request.",
+            "Pamoio keeps neither questions nor answers: the conversation exists only in the practitioner's browser and is cleared when they close the assistant window. For 13 months, with no text, Pamoio keeps the number of questions per practitioner, their cost, a conversation identifier, the type and subject of each answer (closed lists) and the practitioner's feedback. If the practitioner chooses to report a question left unanswered, its text is passed to the team as a support request.",
           ],
         ] as Segment[][],
       },
@@ -845,7 +846,7 @@ export const en: Dictionary = {
           [
             "Patients exercise their rights over their follow-up data with their practitioner. They can also export and delete it themselves from the app (see the ",
             { href: "/en/account-deletion", text: "Account deletion" },
-            " page). Orekio helps the practitioner respond.",
+            " page). Pamoio helps the practitioner respond.",
           ],
           [
             "Under the GDPR, you have the right to access, rectify, erase, restrict, object to, and port your data, as well as the right to withdraw your consent at any time. To exercise these rights, contact ",
@@ -862,7 +863,7 @@ export const en: Dictionary = {
   cgu: {
     pageTitle: "Terms of use",
     metaDescription:
-      "Terms of use for the Orekio service, for practitioners and their patients.",
+      "Terms of use for the Pamoio service, for practitioners and their patients.",
     eyebrow: "Terms",
     heading: "Terms of use",
     sections: [
@@ -870,7 +871,7 @@ export const en: Dictionary = {
         heading: "1. Purpose",
         lines: [
           [
-            "These terms of use (“Terms”) define the conditions of access to and use of the Orekio service, a digital logbook designed to facilitate therapeutic follow-up between a practitioner and their patient. Orekio is not a medical device within the meaning of Regulation (EU) 2017/745 (see the ",
+            "These terms of use (“Terms”) define the conditions of access to and use of the Pamoio service, a digital logbook designed to facilitate therapeutic follow-up between a practitioner and their patient. Pamoio is not a medical device within the meaning of Regulation (EU) 2017/745 (see the ",
             { href: "/en/about", text: "About" },
             " page).",
           ],
@@ -880,7 +881,7 @@ export const en: Dictionary = {
         heading: "2. Access to the service",
         lines: [
           [
-            "Practitioners create their own account. They declare their professional title, accept these Terms and confirm their email address. Two-factor authentication is offered to them. They warrant that they lawfully practise the declared profession; Orekio may ask for proof.",
+            "Practitioners create their own account. They declare their professional title, accept these Terms and confirm their email address. Two-factor authentication is offered to them. They warrant that they lawfully practise the declared profession; Pamoio may ask for proof.",
           ],
           [
             "Practitioners access the service by subscription (see the ",
@@ -899,10 +900,10 @@ export const en: Dictionary = {
         heading: "3. User obligations",
         lines: [
           [
-            "The practitioner agrees to use Orekio solely as part of genuine therapeutic follow-up and with their patient's consent. Orekio does not replace the patient's record, which the practitioner keeps in line with their professional obligations. The patient agrees to provide truthful information.",
+            "The practitioner agrees to use Pamoio solely as part of genuine therapeutic follow-up and with their patient's consent. Pamoio does not replace the patient's record, which the practitioner keeps in line with their professional obligations. The patient agrees to provide truthful information.",
           ],
           [
-            "Everyone keeps their credentials confidential, uses only their own account and tells Orekio without delay if they suspect unauthorised access (",
+            "Everyone keeps their credentials confidential, uses only their own account and tells Pamoio without delay if they suspect unauthorised access (",
             email,
             ").",
           ],
@@ -915,7 +916,7 @@ export const en: Dictionary = {
         heading: "4. Intellectual property",
         lines: [
           [
-            "The service, its brand, and its content remain the exclusive property of Orekio. Data entered by users (sleep diary, scale answers, etc.) remains their property.",
+            "The service, its brand, and its content remain the exclusive property of Pamoio. Data entered by users (sleep diary, scale answers, etc.) remains their property.",
           ],
         ] as Segment[][],
       },
@@ -923,16 +924,16 @@ export const en: Dictionary = {
         heading: "5. Liability",
         lines: [
           [
-            "Orekio displays the data entered as it is and does not substitute for any medical advice. The practitioner alone judges how to read it and what care decisions to make.",
+            "Pamoio displays the data entered as it is and does not substitute for any medical advice. The practitioner alone judges how to read it and what care decisions to make.",
           ],
           [
-            "Orekio is not an emergency service: nobody monitors entries in real time, and no entry triggers an alert. The practitioner's bell only reports certain actions, without their content. In an emergency, call 15 or 112; for suicidal thoughts, 3114 (France).",
+            "Pamoio is not an emergency service: nobody monitors entries in real time, and no entry triggers an alert. The practitioner's bell only reports certain actions, without their content. In an emergency, call 15 or 112; for suicidal thoughts, 3114 (France).",
           ],
           [
-            "Orekio uses reasonable means to keep the service available and secure, without guaranteeing continuous availability: maintenance or an outage may interrupt it. On the phone, patients can keep making entries offline.",
+            "Pamoio uses reasonable means to keep the service available and secure, without guaranteeing continuous availability: maintenance or an outage may interrupt it. On the phone, patients can keep making entries offline.",
           ],
           [
-            "Orekio is liable for its failures under ordinary law. Towards the practitioner, its liability is limited to direct and foreseeable damage. Nothing in these Terms excludes Orekio's liability for gross negligence or wilful misconduct, or where the law forbids limiting it. Neither party is liable for a failure caused by force majeure (Article 1218 of the French Civil Code).",
+            "Pamoio is liable for its failures under ordinary law. Towards the practitioner, its liability is limited to direct and foreseeable damage. Nothing in these Terms excludes Pamoio's liability for gross negligence or wilful misconduct, or where the law forbids limiting it. Neither party is liable for a failure caused by force majeure (Article 1218 of the French Civil Code).",
           ],
         ] as Segment[][],
       },
@@ -940,7 +941,7 @@ export const en: Dictionary = {
         heading: "6. AI assistant",
         lines: [
           [
-            "For practitioners, in the web app, the service includes an AI assistant that helps with using Orekio: it explains the app and how a score is calculated, guides step by step, offers to open a screen and prepares certain actions.",
+            "For practitioners, in the web app, the service includes an AI assistant that helps with using Pamoio: it explains the app and how a score is calculated, guides step by step, offers to open a screen and prepares certain actions.",
           ],
           [
             "The assistant is configured and filtered to give no clinical advice, interpret no data and recommend no module. Its answers may contain errors; clinical judgement remains the practitioner's.",
@@ -949,7 +950,7 @@ export const en: Dictionary = {
             "No action prepared by the assistant is saved until the practitioner clicks “Confirm”. The practitioner remains responsible for the actions they confirm.",
           ],
           [
-            "The practitioner agrees not to describe in the assistant any clinical situation or any health data. To prepare an action, they may refer to a patient by full name or alias, which Orekio removes from the question.",
+            "The practitioner agrees not to describe in the assistant any clinical situation or any health data. To prepare an action, they may refer to a patient by full name or alias, which Pamoio removes from the question.",
           ],
           [
             "The number of questions is limited. The assistant may be suspended at any time.",
@@ -990,7 +991,7 @@ export const en: Dictionary = {
             "When the freeze ends, the practitioner's follow-ups are erased; their account remains, and a new subscription restores access. A patient followed by another practitioner loses their relationship with this one and the modules only this one followed, with their entries; a patient with no practitioner left is erased. A patient whose practitioners are all frozen is told in the app in the 30 days before, and can export their data.",
           ],
           [
-            "Orekio may suspend or close an account for a serious breach of these Terms, after a warning, except in an emergency or under a legal obligation. Orekio will notify users before any permanent end of the service and give them time to export their data.",
+            "Pamoio may suspend or close an account for a serious breach of these Terms, after a warning, except in an emergency or under a legal obligation. Pamoio will notify users before any permanent end of the service and give them time to export their data.",
           ],
         ] as Segment[][],
       },
@@ -1002,7 +1003,7 @@ export const en: Dictionary = {
             { href: "/en/privacy", text: "privacy policy" },
             ".",
           ],
-          ["Orekio sells no data and shows no advertising."],
+          ["Pamoio sells no data and shows no advertising."],
         ] as Segment[][],
       },
       {
@@ -1023,17 +1024,17 @@ export const en: Dictionary = {
   accountDeletion: {
     pageTitle: "Account deletion",
     metaDescription:
-      "How to delete your Orekio account and all associated data.",
+      "How to delete your Pamoio account and all associated data.",
     eyebrow: "Account deletion",
-    heading: "Delete your Orekio account and data",
+    heading: "Delete your Pamoio account and data",
     noticeBox:
-      "You can delete your Orekio account and all associated data at any time, from the mobile app or by email. This page explains how, and what happens to your data.",
+      "You can delete your Pamoio account and all associated data at any time, from the mobile app or by email. This page explains how, and what happens to your data.",
     sections: [
       {
         heading: "How to request deletion",
         lines: [
           [
-            "In the Orekio mobile app, open the Profile tab, go to the \u201cMy data\u201d section, then tap \u201cDelete my account and data\u201d and confirm. Deletion is immediate and permanent.",
+            "In the Pamoio mobile app, open the Profile tab, go to the \u201cMy data\u201d section, then tap \u201cDelete my account and data\u201d and confirm. Deletion is immediate and permanent.",
           ],
           [
             "If you no longer have access to the app, email ",

@@ -1,9 +1,9 @@
 ---
 title: "Naming what I feel: why the right word matters in consultation"
-description: "Moving from \"I feel bad\" to a precise word. The models, the clinical value, and what Orekio does with it: display, without concluding."
+description: "Moving from \"I feel bad\" to a precise word. The models, the clinical value, and what Pamoio does with it: display, without concluding."
 date: "2026-09-08"
 updated: "2026-09-16"
-author: "The Orekio team"
+author: "The Pamoio team"
 tags: ["naming what I feel", "emotion regulation", "CBT"]
 draft: false
 cover: "/blog/nommer-ce-que-je-ressens.png"
@@ -22,13 +22,13 @@ Naming an emotion accurately, what is called emotional granularity, is associate
 
 ## The models
 
-Several models coexist: Plutchik's wheel (eight primary emotions, with intensities and combinations), the *Geneva Emotion Wheel*, a research instrument, or Gloria Willcox's feeling wheel (1982), arranged in concentric circles and stemming from transactional analysis. They have neither the same origin nor the same use, but none is a measuring instrument: they are maps. Orekio relies on Willcox's wheel, the simplest for a patient to read, in eight families.
+Several models coexist: Plutchik's wheel (eight primary emotions, with intensities and combinations), the *Geneva Emotion Wheel*, a research instrument, or Gloria Willcox's feeling wheel (1982), arranged in concentric circles and stemming from transactional analysis. They have neither the same origin nor the same use, but none is a measuring instrument: they are maps. Pamoio relies on Willcox's wheel, the simplest for a patient to read, in eight families.
 
-## What Orekio does with it, and what belongs to you
+## What Pamoio does with it, and what belongs to you
 
-In Orekio, Naming what I feel is a module you open when you judge it useful. Between two appointments, the patient picks a family, then a shade as fine as they wish, notes an intensity from 1 to 5, the context and, if they want, a few words. If they cannot find a word, they can save an entry without a word. At the next appointment, you find these entries as they are, in the order they wrote them.
+In Pamoio, Naming what I feel is a module you open when you judge it useful. Between two appointments, the patient picks a family, then a shade as fine as they wish, notes an intensity from 1 to 5, the context and, if they want, a few words. If they cannot find a word, they can save an entry without a word. At the next appointment, you find these entries as they are, in the order they wrote them.
 
-Orekio does not summarise mood, draws no interpreted curve and gives no signal. You read the patient's words. As with the other modules, this is consistent with its status as a digital logbook, not a medical device (see [About](/en/about)).
+Pamoio does not summarise mood, draws no interpreted curve and gives no signal. You read the patient's words. As with the other modules, this is consistent with its status as a digital logbook, not a medical device (see [About](/en/about)).
 
 ## In practice
 

@@ -1,9 +1,9 @@
 ---
 title: "Les colonnes de Beck : le relevé de pensées en TCC"
-description: "Repérer et mettre à l'épreuve les pensées automatiques. Les formats, comment les remplir, et ce qu'Orekio en fait : afficher, sans conclure."
+description: "Repérer et mettre à l'épreuve les pensées automatiques. Les formats, comment les remplir, et ce qu'Pamoio en fait : afficher, sans conclure."
 date: "2026-09-08"
 updated: "2026-09-16"
-author: "L’équipe Orekio"
+author: "L’équipe Pamoio"
 tags: ["colonnes de Beck", "restructuration cognitive", "TCC"]
 draft: false
 cover: "/blog/colonnes-de-beck-restructuration-cognitive.png"
@@ -27,11 +27,11 @@ Le format étendu ajoute : les arguments pour et contre la pensée, une pensée 
 
 Le relevé se remplit au plus près du moment où l'émotion a eu lieu ; rempli plusieurs jours après, il perd en précision. C'est un support de réflexion, relu et travaillé en rendez-vous : ce qui compte est la démarche, pas une bonne réponse.
 
-## Ce qu'Orekio en fait, et ce qui vous appartient
+## Ce qu'Pamoio en fait, et ce qui vous appartient
 
-Dans Orekio, les colonnes de Beck sont un module que vous ouvrez, en général après un premier travail sur les émotions (par exemple avec [Nommer ce que je ressens](/fr/blog/nommer-ce-que-je-ressens)). Le patient remplit ses relevés depuis son téléphone, entre deux rendez-vous, en cinq étapes : situation, émotion, pensée automatique, arguments, pensée alternative. Vous les retrouvez ensuite intégralement, fiche par fiche, avec la date, et vous pouvez en relire deux côte à côte.
+Dans Pamoio, les colonnes de Beck sont un module que vous ouvrez, en général après un premier travail sur les émotions (par exemple avec [Nommer ce que je ressens](/fr/blog/nommer-ce-que-je-ressens)). Le patient remplit ses relevés depuis son téléphone, entre deux rendez-vous, en cinq étapes : situation, émotion, pensée automatique, arguments, pensée alternative. Vous les retrouvez ensuite intégralement, fiche par fiche, avec la date, et vous pouvez en relire deux côte à côte.
 
-Orekio n'analyse pas le contenu, ne compte rien et ne repère aucune distorsion à votre place. Le repérage des distorsions et la relecture se font en consultation. C'est cohérent avec son statut de carnet de bord numérique, et non de dispositif médical (voir [À propos](/fr/a-propos)).
+Pamoio n'analyse pas le contenu, ne compte rien et ne repère aucune distorsion à votre place. Le repérage des distorsions et la relecture se font en consultation. C'est cohérent avec son statut de carnet de bord numérique, et non de dispositif médical (voir [À propos](/fr/a-propos)).
 
 ## En pratique
 

@@ -16,7 +16,7 @@ const ibmPlexMono = IBM_Plex_Mono({
 });
 
 // Root layout for /beta, the test path handed to beta testers. It lives
-// outside app/[lang] so the short URL orekio.fr/beta works as-is, and it
+// outside app/[lang] so the short URL pamoio.com/beta works as-is, and it
 // has no site header/footer: the page stands alone, like the printed
 // infographic it replaces. French only, so <html lang="fr">.
 export const metadata: Metadata = {

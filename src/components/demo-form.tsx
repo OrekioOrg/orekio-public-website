@@ -6,7 +6,7 @@ import type { DemoFormCopy } from "@/i18n/dictionaries/fr";
 
 type Status = "idle" | "sending" | "sent" | "error" | "tooMany";
 
-// Bornes du contrat de l'API (`DemoRequestBody`, OrekioOrg/Orekio).
+// Bornes du contrat de l'API (`DemoRequestBody`, OrekioOrg/Pamoio).
 const NAME_MAX = 120;
 const MESSAGE_MAX = 1000;
 // L'hébergement de l'API s'endort sans trafic : sa première réponse peut prendre

@@ -1,9 +1,9 @@
 ---
 title: "L'agenda du sommeil : à quoi il sert entre deux rendez-vous"
-description: "Ce qu'un agenda du sommeil tenu chaque matin apporte à la consultation, comment l'introduire avec un patient, et ce qu'Orekio en fait : afficher, sans conclure."
+description: "Ce qu'un agenda du sommeil tenu chaque matin apporte à la consultation, comment l'introduire avec un patient, et ce qu'Pamoio en fait : afficher, sans conclure."
 date: "2026-09-08"
 updated: "2026-09-16"
-author: "L’équipe Orekio"
+author: "L’équipe Pamoio"
 tags: ["agenda du sommeil", "TCC de l'insomnie", "consultation"]
 draft: false
 cover: "/blog/agenda-du-sommeil-entre-deux-rendez-vous.png"
@@ -29,13 +29,13 @@ Rempli après coup, en salle d'attente, l'agenda perd l'essentiel de sa valeur :
 
 Tenir l'agenda déplace souvent l'attention du ressenti diffus (« j'ai mal dormi ») vers une observation plus fine (« je me suis réveillé une fois, vers 4 h, et je me suis rendormi »).
 
-## Ce qu'Orekio en fait, et ce qui vous appartient
+## Ce qu'Pamoio en fait, et ce qui vous appartient
 
-Dans Orekio, l'agenda du sommeil est un module que vous ouvrez quand vous le jugez utile. Le patient le remplit chaque matin depuis son téléphone, même sans réseau, avec un rappel à heure fixe si vous l'avez posé, qu'il peut décaler. Au rendez-vous suivant, vous retrouvez l'historique complet.
+Dans Pamoio, l'agenda du sommeil est un module que vous ouvrez quand vous le jugez utile. Le patient le remplit chaque matin depuis son téléphone, même sans réseau, avec un rappel à heure fixe si vous l'avez posé, qu'il peut décaler. Au rendez-vous suivant, vous retrouvez l'historique complet.
 
-Orekio affiche ces données, et s'arrête là. Ce qui apparaît à l'écran est un historique neutre : des heures, des durées, les mots du patient. Orekio ne calcule aucun score de sommeil, n'émet aucun signal sur une nuit courte et ne compare à aucune norme. La lecture clinique vous appartient : décalage de phase, hygiène de sommeil, indication d'une prise en charge spécifique.
+Pamoio affiche ces données, et s'arrête là. Ce qui apparaît à l'écran est un historique neutre : des heures, des durées, les mots du patient. Pamoio ne calcule aucun score de sommeil, n'émet aucun signal sur une nuit courte et ne compare à aucune norme. La lecture clinique vous appartient : décalage de phase, hygiène de sommeil, indication d'une prise en charge spécifique.
 
-C'est un choix : Orekio est conçu comme un carnet de bord numérique, et non comme un dispositif médical. Son rôle est de rendre disponible ; conclure vous appartient.
+C'est un choix : Pamoio est conçu comme un carnet de bord numérique, et non comme un dispositif médical. Son rôle est de rendre disponible ; conclure vous appartient.
 
 ## En pratique
 

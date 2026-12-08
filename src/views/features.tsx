@@ -93,7 +93,7 @@ export default async function FonctionnalitesPage({
               >
                 <div className="md:col-span-4">
                   <h2 className="flex items-center gap-3 text-[20px] font-medium text-on-surface-strong">
-                    {/* Le symbole Orekio en puce : deux demi-disques. */}
+                    {/* Le symbole Pamoio en puce : deux demi-disques. */}
                     <span
                       aria-hidden="true"
                       className="inline-flex h-3.5 w-3.5 shrink-0 overflow-hidden rounded-full"

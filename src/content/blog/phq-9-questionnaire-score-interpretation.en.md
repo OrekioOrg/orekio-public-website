@@ -1,9 +1,9 @@
 ---
 title: "The PHQ-9: questionnaire, score and clinical reading"
-description: "What the PHQ-9 is, how it is scored, what its thresholds indicate, and what Orekio does with it: display, without concluding."
+description: "What the PHQ-9 is, how it is scored, what its thresholds indicate, and what Pamoio does with it: display, without concluding."
 date: "2026-09-08"
 updated: "2026-09-16"
-author: "The Orekio team"
+author: "The Pamoio team"
 tags: ["PHQ-9", "clinical scales", "depression"]
 draft: false
 cover: "/blog/phq-9-questionnaire-score-interpretation.png"
@@ -28,17 +28,17 @@ The bands from the validation study (Kroenke, Spitzer and Williams, 2001) are: 5
 
 These figures remain a marker: diagnosis stays a clinical act, made in interview. The PHQ-9 complements that interview, which keeps the final word. Any answer other than 0 to item 9, on thoughts of death or self-harm, calls for a direct assessment of suicide risk in interview.
 
-## What Orekio does with it, and what belongs to you
+## What Pamoio does with it, and what belongs to you
 
-In Orekio, the PHQ-9 is a module you open when you judge it useful. The patient fills it in from their phone, in the French translation for France reproduced word for word. At the next appointment, you find the total score, the item-by-item detail, and the previous administrations one below the other.
+In Pamoio, the PHQ-9 is a module you open when you judge it useful. The patient fills it in from their phone, in the French translation for France reproduced word for word. At the next appointment, you find the total score, the item-by-item detail, and the previous administrations one below the other.
 
-Orekio displays the score and the detail of the answers, and stops there. It shows no severity band, compares to no norm and gives no signal, including on item 9. This choice is deliberate: Orekio is designed as a digital logbook, not as a medical device (see [About](/en/about)). The clinical reading, the course of action and the assessment of suicide risk belong entirely to you.
+Pamoio displays the score and the detail of the answers, and stops there. It shows no severity band, compares to no norm and gives no signal, including on item 9. This choice is deliberate: Pamoio is designed as a digital logbook, not as a medical device (see [About](/en/about)). The clinical reading, the course of action and the assessment of suicide risk belong entirely to you.
 
-Concretely, the PHQ-9 in Orekio makes a data point available, and vigilance remains yours: it is you who organise the framework around it (rhythm of administrations, interview, [safety plan](/en/blog/plan-de-securite-comment-le-construire) where appropriate).
+Concretely, the PHQ-9 in Pamoio makes a data point available, and vigilance remains yours: it is you who organise the framework around it (rhythm of administrations, interview, [safety plan](/en/blog/plan-de-securite-comment-le-construire) where appropriate).
 
 ## In practice
 
-A first administration, at the start of care, gives a baseline. Many practitioners have it repeated every two to four weeks, during a treatment or a psychotherapy, as a numerical support the patient and you look at together. It is you who set the rhythm, in consultation; Orekio simply displays the administrations one below the other.
+A first administration, at the start of care, gives a baseline. Many practitioners have it repeated every two to four weeks, during a treatment or a psychotherapy, as a numerical support the patient and you look at together. It is you who set the rhythm, in consultation; Pamoio simply displays the administrations one below the other.
 
 ## Sources
 

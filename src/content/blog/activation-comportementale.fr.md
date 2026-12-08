@@ -1,9 +1,9 @@
 ---
 title: "L'activation comportementale : des activités qui comptent, entre deux rendez-vous"
-description: "Prévoir de petites activités reliées à ce qui compte pour le patient, les faire, noter ce qu'elles apportent. Ce que la méthode apporte, et comment Orekio la fait vivre entre deux rendez-vous."
+description: "Prévoir de petites activités reliées à ce qui compte pour le patient, les faire, noter ce qu'elles apportent. Ce que la méthode apporte, et comment Pamoio la fait vivre entre deux rendez-vous."
 date: "2026-10-14"
 updated: "2026-10-17"
-author: "L’équipe Orekio"
+author: "L’équipe Pamoio"
 tags: ["activation comportementale", "dépression", "TCC"]
 draft: false
 cover: "/blog/activation-comportementale.png"
@@ -32,13 +32,13 @@ Pour vous, c'est une matière concrète pour la consultation : ce qui a été fa
 
 Évaluée dans plus de cent essais, l'activation comportementale fait aussi bien que les autres psychothérapies de la dépression de l'adulte (Cuijpers et coll., 2026), TCC comprise (Uphoff et coll., 2020). Sa force tient à sa simplicité : dans l'essai COBRA, des intervenants sans formation à la psychothérapie l'ont délivrée avec des résultats équivalents à ceux d'une TCC menée par des professionnels (Richards et coll., 2016). Le NICE la recommande en première intention et, pour une dépression moins sévère, sous forme d'auto-support guidé : le patient avance entre les rendez-vous, le praticien l'encourage et fait le point avec lui.
 
-## Ce qu'Orekio en fait, et ce qui vous appartient
+## Ce qu'Pamoio en fait, et ce qui vous appartient
 
-Dans Orekio, l'activation comportementale est un module que vous ouvrez quand vous le jugez utile ; le patient le retrouve sous le nom « Mes activités ». En consultation, vous construisez avec lui, domaine par domaine, ce qui compte et les activités qui s'y rattachent, chacune rangée Facile, Moyen ou Difficile. Vous pouvez aussi lui proposer des idées générales pour compléter.
+Dans Pamoio, l'activation comportementale est un module que vous ouvrez quand vous le jugez utile ; le patient le retrouve sous le nom « Mes activités ». En consultation, vous construisez avec lui, domaine par domaine, ce qui compte et les activités qui s'y rattachent, chacune rangée Facile, Moyen ou Difficile. Vous pouvez aussi lui proposer des idées générales pour compléter.
 
 Sur son téléphone, même sans réseau, le patient retrouve sa semaine d'un coup d'œil : une pastille par activité, pleine quand elle est faite, en contour quand elle est prévue. Il prévoit une activité pour un jour, avec une heure qu'il est invité à fixer, et peut recevoir un rappel régulier à l'horaire choisi. Quand il la coche, il note s'il le souhaite, de 0 à 10, le plaisir ressenti et le sentiment d'avoir accompli quelque chose.
 
-Au rendez-vous suivant, s'il a accepté le partage, vous retrouvez un compte rendu clair, semaine par semaine et domaine par domaine : ce qui était prévu, ce qui a été fait, ses notes et ses mots. Le patient, lui, voit ce qu'il a accompli, dit simplement (« 3 faites, 4 à venir »), sans score ni jugement : une activité qui n'a pas pu se faire reste une piste à reprendre ensemble. La lecture clinique reste la vôtre ; Orekio est conçu comme un carnet de bord numérique au service de la consultation (voir [À propos](/fr/a-propos)).
+Au rendez-vous suivant, s'il a accepté le partage, vous retrouvez un compte rendu clair, semaine par semaine et domaine par domaine : ce qui était prévu, ce qui a été fait, ses notes et ses mots. Le patient, lui, voit ce qu'il a accompli, dit simplement (« 3 faites, 4 à venir »), sans score ni jugement : une activité qui n'a pas pu se faire reste une piste à reprendre ensemble. La lecture clinique reste la vôtre ; Pamoio est conçu comme un carnet de bord numérique au service de la consultation (voir [À propos](/fr/a-propos)).
 
 ## En pratique
 

@@ -1,9 +1,9 @@
 ---
 title: "The sleep diary: what it is for between two appointments"
-description: "What a sleep diary kept every morning brings to the consultation, how to introduce it with a patient, and what Orekio does with it: display, without concluding."
+description: "What a sleep diary kept every morning brings to the consultation, how to introduce it with a patient, and what Pamoio does with it: display, without concluding."
 date: "2026-09-08"
 updated: "2026-09-16"
-author: "The Orekio team"
+author: "The Pamoio team"
 tags: ["sleep diary", "CBT for insomnia", "consultation"]
 draft: false
 cover: "/blog/agenda-du-sommeil-entre-deux-rendez-vous.png"
@@ -29,13 +29,13 @@ Filled in afterwards, in the waiting room, the diary loses most of its value: it
 
 Keeping the diary often shifts attention from a diffuse feeling ("I slept badly") to a finer observation ("I woke up once, around 4 a.m., and fell back asleep").
 
-## What Orekio does with it, and what belongs to you
+## What Pamoio does with it, and what belongs to you
 
-In Orekio, the sleep diary is a module you open when you judge it useful. The patient fills it in every morning from their phone, even without a network, with a fixed-time reminder if you have set one, which they can shift. At the next appointment, you find the full history.
+In Pamoio, the sleep diary is a module you open when you judge it useful. The patient fills it in every morning from their phone, even without a network, with a fixed-time reminder if you have set one, which they can shift. At the next appointment, you find the full history.
 
-Orekio displays this data, and stops there. What appears on screen is a neutral history: times, durations, the patient's words. Orekio calculates no sleep score, gives no signal about a short night and compares to no norm. The clinical reading belongs to you: phase shift, sleep hygiene, whether a specific treatment is indicated.
+Pamoio displays this data, and stops there. What appears on screen is a neutral history: times, durations, the patient's words. Pamoio calculates no sleep score, gives no signal about a short night and compares to no norm. The clinical reading belongs to you: phase shift, sleep hygiene, whether a specific treatment is indicated.
 
-This is a choice: Orekio is designed as a digital logbook, not as a medical device. Its role is to make available; concluding belongs to you.
+This is a choice: Pamoio is designed as a digital logbook, not as a medical device. Its role is to make available; concluding belongs to you.
 
 ## In practice
 

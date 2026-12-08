@@ -202,7 +202,7 @@ function Form({ initial }: { initial: Draft | null }) {
           Merci beaucoup&nbsp;!
         </h2>
         <p className="mt-3 text-[17px] font-light">
-          Vos retours nous sont précieux pour améliorer Orekio.
+          Vos retours nous sont précieux pour améliorer Pamoio.
         </p>
       </div>
     );
@@ -238,7 +238,7 @@ function Form({ initial }: { initial: Draft | null }) {
       {page === 0 && (
         <div className="mt-10 rounded-2xl bg-primary-container p-5 text-[15px] leading-relaxed text-on-primary-container sm:p-6">
           <p className="font-medium">
-            Merci de tester Orekio&nbsp;! Ce questionnaire prend environ 10
+            Merci de tester Pamoio&nbsp;! Ce questionnaire prend environ 10
             minutes.
           </p>
           <p className="mt-2 font-light">

@@ -104,24 +104,24 @@ const REFUSAL: DemoAnswer = {
 export const assistantEn: AssistantPageCopy = {
   pageTitle: "AI assistant",
   metaDescription:
-    "The Orekio AI assistant explains the app, guides you step by step, finds a piece of information and prepares an action you confirm. It displays, it never concludes, and Orekio does not itself send the model any of your patients' data.",
+    "The Pamoio AI assistant explains the app, guides you step by step, finds a piece of information and prepares an action you confirm. It displays, it never concludes, and Pamoio does not itself send the model any of your patients' data.",
   eyebrow: "The practitioner's AI assistant",
   headingLine1: "Ask the question.",
-  headingLine2: "Orekio shows you.",
+  headingLine2: "Pamoio shows you.",
   lede: "A window that follows you from screen to screen. It explains the app, guides you step by step, finds a piece of information and prepares an action.",
-  ledeStrong: "It displays, it never concludes, and Orekio does not itself send the model any of your patients' data.",
+  ledeStrong: "It displays, it never concludes, and Pamoio does not itself send the model any of your patients' data.",
   scope: "In the practitioner web app. The patient app has no assistant.",
   stats: [
     { value: "13", label: "answer forms" },
     { value: "12", label: "pieces of information" },
     { value: "6", label: "actions to confirm" },
-    { value: "0", label: "patient data added by Orekio" },
+    { value: "0", label: "patient data added by Pamoio" },
   ],
   demo: {
     ariaLabel: "Assistant demonstration",
     windowTitle: "AI assistant",
-    notice: "You are talking to an AI. Its answers are about using Orekio.",
-    placeholder: "Ask your question about Orekio",
+    notice: "You are talking to an AI. Its answers are about using Pamoio.",
+    placeholder: "Ask your question about Pamoio",
     waiting: "Answer in progress",
     patientChip: "Camille M.",
     fictional: "Animated demonstration · fictional patient and data",
@@ -154,7 +154,7 @@ export const assistantEn: AssistantPageCopy = {
     eyebrow: "What it can do",
     title: "An answer designed for each question",
     description:
-      "The model does not write everything. Most of the time it points: to a walkthrough, a screen, a field, a piece of information. Orekio then writes the answer with its own labels and reads the data itself, the way the screen reads it.",
+      "The model does not write everything. Most of the time it points: to a walkthrough, a screen, a field, a piece of information. Pamoio then writes the answer with its own labels and reads the data itself, the way the screen reads it.",
     tiles: [
       {
         tag: "Free-text answer",
@@ -370,7 +370,7 @@ export const assistantEn: AssistantPageCopy = {
     eyebrow: "Confidentiality",
     title: "Displayed, yes. Sent, no.",
     description:
-      "Orekio does not itself pass your patients' names, entries or scores, or your notes, to the model. When you ask for information about a patient, Orekio reads and displays it. The names of your patients and invitees, and any email address, are removed from your question twice before sending: in the browser, then on the server.",
+      "Pamoio does not itself pass your patients' names, entries or scores, or your notes, to the model. When you ask for information about a patient, Pamoio reads and displays it. The names of your patients and invitees, and any email address, are removed from your question twice before sending: in the browser, then on the server.",
     typedTitle: "What you type",
     sentTitle: "What is sent",
     question: [
@@ -380,10 +380,10 @@ export const assistantEn: AssistantPageCopy = {
       { text: "camille.m@example.com", replacedBy: "cette adresse" },
     ],
     returnedTitle: "What comes back",
-    returned: "A proposal in a closed form, checked by the server: schedule the PHQ-9, Monday at 09:00. The patient comes from the record or from your question, recognised by Orekio, never from the model.",
+    returned: "A proposal in a closed form, checked by the server: schedule the PHQ-9, Monday at 09:00. The patient comes from the record or from your question, recognised by Pamoio, never from the model.",
     receivedTitle: "Received by the model",
     received: "The instructions, the user guide, closed lists (modules, fields, walkthroughs, actions), the screen's name, the module on display, whether a record is open, today's date and your questions, without recognised names or addresses. A second model checks the question and any free-text answer.",
-    neverTitle: "Never passed on by Orekio",
+    neverTitle: "Never passed on by Pamoio",
     never: "The page address, the patient's identifier, their name, entries, scores, notes, the list of what they are tracking. A card's result stays in your browser.",
     limitTitle: "A limit to be aware of",
     limit: "The rest of your question goes out as you write it. No filter recognises a clinical situation described in plain words, or a single name typed in lower case, misspelled or not on your list: do not write patient data in the field.",
@@ -422,7 +422,7 @@ export const assistantEn: AssistantPageCopy = {
       { title: "Plain text only", description: "No tag, image or link coming from the model is interpreted." },
       { title: "Output filter", description: "An out-of-scope free-text answer is removed before it can be read: “This answer cannot be displayed.”" },
       { title: "AI notice", description: "“You are talking to an AI”, at the top of the conversation." },
-      { title: "No text kept", description: "Orekio keeps neither your questions nor the answers, only counters with no text, except a question you choose to report. The conversation lives in the tab and the cross clears it." },
+      { title: "No text kept", description: "Pamoio keeps neither your questions nor the answers, only counters with no text, except a question you choose to report. The conversation lives in the tab and the cross clears it." },
       { title: "Your feedback", description: "Two thumbs under a rendered answer, helpful or not, in one gesture." },
       { title: "Reported question", description: "Under an “I don't know”, you reread the text and decide whether to send it to the team." },
       { title: "Always there", description: "Movable, collapsible into a pill, the window follows you from one screen to the next." },

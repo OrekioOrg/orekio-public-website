@@ -29,12 +29,12 @@ export const ANALYTICS: {
 
 /**
  * La demande de démonstration : la route de l'API de l'application qui l'envoie par
- * e-mail à l'équipe (OrekioOrg/Orekio, `modules/support/demo.ts`), et l'adresse à
+ * e-mail à l'équipe (OrekioOrg/Pamoio, `modules/support/demo.ts`), et l'adresse à
  * qui écrire quand le formulaire échoue.
  */
 export const DEMO_FORM = {
   endpoint: "https://orekio-api.onrender.com/v1/support/demo",
-  email: "contact@orekio.fr",
+  email: "contact@pamoio.com",
 } as const;
 
 /**

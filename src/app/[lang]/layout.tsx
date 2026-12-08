@@ -69,12 +69,12 @@ export async function generateMetadata({
     // pageMetadata only sets a plain string title.
     title: {
       default: dict.meta.title,
-      template: `%s - Orekio`,
+      template: `%s - Pamoio`,
     },
     applicationName: SITE_NAME,
     category: "health",
     keywords: [
-      "Orekio",
+      "Pamoio",
       "carnet de bord numérique",
       "armoire thérapeutique",
       "suivi thérapeutique",
@@ -154,12 +154,12 @@ export default async function RootLayout({
           <div className="mx-auto flex h-[58px] max-w-6xl items-center justify-between gap-6 px-6">
             <Link href={`/${lang}`} className="flex items-center gap-3">
               <Image
-                src={`${basePath}/brand/orekio-symbole-nav.svg`}
-                alt="Orekio"
+                src={`${basePath}/brand/pamoio-symbole-nav.svg`}
+                alt="Pamoio"
                 width={28}
                 height={28}
               />
-              <span className="text-[18px] font-normal">Orekio</span>
+              <span className="text-[18px] font-normal">Pamoio</span>
             </Link>
             <SiteNav links={navLinks} />
             <div className="flex items-center gap-4">
@@ -190,8 +190,8 @@ export default async function RootLayout({
             <div className="flex flex-col gap-8 md:flex-row md:justify-between">
               <div className="flex items-center gap-3">
                 <Image
-                  src={`${basePath}/brand/orekio-symbole-mono-teal.svg`}
-                  alt="Orekio"
+                  src={`${basePath}/brand/pamoio-symbole-mono-teal.svg`}
+                  alt="Pamoio"
                   width={24}
                   height={24}
                 />
@@ -215,7 +215,7 @@ export default async function RootLayout({
               {dict.footer.disclaimer}
             </p>
             <div className="mt-4 flex flex-wrap items-center gap-x-4 gap-y-2 font-mono text-[11px] text-on-surface-variant">
-              <span>© {new Date().getFullYear()} Orekio</span>
+              <span>© {new Date().getFullYear()} Pamoio</span>
               {legalLinks.map((link) => (
                 <Link
                   key={link.href}

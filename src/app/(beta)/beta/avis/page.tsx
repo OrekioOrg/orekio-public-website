@@ -7,8 +7,8 @@ import { FeedbackForm } from "./feedback-form";
 // Questionnaire des beta testeurs, version intégrée du formulaire Tally.
 // Noindex et hors sitemap, comme /beta.
 export const metadata: Metadata = {
-  title: "Votre avis sur Orekio",
-  description: "Donnez-nous votre avis sur Orekio.",
+  title: "Votre avis sur Pamoio",
+  description: "Donnez-nous votre avis sur Pamoio.",
   alternates: { canonical: "/beta/avis" },
   robots: { index: false, follow: false },
 };
@@ -20,12 +20,12 @@ export default function BetaFeedbackPage() {
         <div className="mx-auto flex max-w-3xl items-center justify-between gap-4 px-4 py-5 sm:px-8">
           <Link href="/beta" className="flex items-center gap-2.5">
             <Image
-              src={`${basePath}/brand/orekio-symbole-nav.svg`}
+              src={`${basePath}/brand/pamoio-symbole-nav.svg`}
               alt=""
               width={28}
               height={28}
             />
-            <span className="text-[18px]">Orekio</span>
+            <span className="text-[18px]">Pamoio</span>
           </Link>
           <Link
             href="/beta"
@@ -36,7 +36,7 @@ export default function BetaFeedbackPage() {
         </div>
         <div className="mx-auto max-w-3xl px-4 pt-8 pb-12 sm:px-8 sm:pt-12 sm:pb-16">
           <h1 className="text-[34px] leading-[1.05] font-medium tracking-[-0.03em] sm:text-[56px]">
-            Votre avis sur Orekio
+            Votre avis sur Pamoio
           </h1>
         </div>
       </header>

@@ -1,9 +1,9 @@
 ---
 title: "Beck's thought records: the thought record in CBT"
-description: "Spotting and testing automatic thoughts. The formats, how to fill them in, and what Orekio does with them: display, without concluding."
+description: "Spotting and testing automatic thoughts. The formats, how to fill them in, and what Pamoio does with them: display, without concluding."
 date: "2026-09-08"
 updated: "2026-09-16"
-author: "The Orekio team"
+author: "The Pamoio team"
 tags: ["Beck's thought records", "cognitive restructuring", "CBT"]
 draft: false
 cover: "/blog/colonnes-de-beck-restructuration-cognitive.png"
@@ -27,11 +27,11 @@ Writing slows down reasoning and makes recurring cognitive distortions visible: 
 
 The record is filled in as close as possible to the moment the emotion occurred; filled in several days later, it loses precision. It is a support for reflection, reread and worked on at the appointment: what matters is the process, not a right answer.
 
-## What Orekio does with it, and what belongs to you
+## What Pamoio does with it, and what belongs to you
 
-In Orekio, Beck's thought records are a module you open, usually after some initial work on emotions (for example with [Naming what I feel](/en/blog/nommer-ce-que-je-ressens)). The patient fills in their records from their phone, between two appointments, in five steps: situation, emotion, automatic thought, arguments, alternative thought. You then find them in full, record by record, with the date, and you can reread two of them side by side.
+In Pamoio, Beck's thought records are a module you open, usually after some initial work on emotions (for example with [Naming what I feel](/en/blog/nommer-ce-que-je-ressens)). The patient fills in their records from their phone, between two appointments, in five steps: situation, emotion, automatic thought, arguments, alternative thought. You then find them in full, record by record, with the date, and you can reread two of them side by side.
 
-Orekio does not analyse the content, counts nothing and spots no distortion in your place. Spotting distortions and rereading happen in consultation. This is consistent with its status as a digital logbook, not a medical device (see [About](/en/about)).
+Pamoio does not analyse the content, counts nothing and spots no distortion in your place. Spotting distortions and rereading happen in consultation. This is consistent with its status as a digital logbook, not a medical device (see [About](/en/about)).
 
 ## In practice
 

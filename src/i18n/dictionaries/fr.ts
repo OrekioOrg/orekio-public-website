@@ -15,8 +15,8 @@ export interface PricingPlan {
 }
 
 const email: Segment = {
-  href: "mailto:contact@orekio.app",
-  text: "contact@orekio.app",
+  href: "mailto:contact@pamoio.com",
+  text: "contact@pamoio.com",
   external: true,
 };
 
@@ -24,9 +24,9 @@ export const fr = {
   assistantPage: assistantFr,
   faqPage: faqFr,
   meta: {
-    title: "Orekio, l'accompagnement thérapeutique entre les rendez-vous",
+    title: "Pamoio, l'accompagnement thérapeutique entre les rendez-vous",
     description:
-      "Votre armoire thérapeutique numérique, entre les consultations : agenda du sommeil, PHQ-9, plan de sécurité, et une bibliothèque d'outils à choisir pour chaque patient. Un carnet de bord numérique : Orekio affiche, le praticien interprète.",
+      "Votre armoire thérapeutique numérique, entre les consultations : agenda du sommeil, PHQ-9, plan de sécurité, et une bibliothèque d'outils à choisir pour chaque patient. Un carnet de bord numérique : Pamoio affiche, le praticien interprète.",
   },
 
   nav: {
@@ -42,9 +42,9 @@ export const fr = {
   },
 
   footer: {
-    tagline: "Orekio, l'armoire thérapeutique numérique",
+    tagline: "Pamoio, l'armoire thérapeutique numérique",
     disclaimer:
-      "Orekio est conçu comme un carnet de bord numérique, et non comme un dispositif médical. Les données sont affichées telles quelles : leur interprétation, comme toute décision clinique, relève du praticien.",
+      "Pamoio est conçu comme un carnet de bord numérique, et non comme un dispositif médical. Les données sont affichées telles quelles : leur interprétation, comme toute décision clinique, relève du praticien.",
     legalNotice: "Mentions légales",
     privacy: "Confidentialité",
     terms: "CGU",
@@ -72,8 +72,8 @@ export const fr = {
       eyebrow: "Comment ça marche",
       title: "Trois temps, d'une consultation à l'autre.",
       description:
-        "Pour les psychologues, psychiatres, infirmiers en pratique avancée, infirmiers et médecins généralistes. Orekio n'est pas une application d'autosoins : c'est un outil partagé, avec un seul abonnement, le vôtre.",
-      videoTitle: "Orekio en une minute",
+        "Pour les psychologues, psychiatres, infirmiers en pratique avancée, infirmiers et médecins généralistes. Pamoio n'est pas une application d'autosoins : c'est un outil partagé, avec un seul abonnement, le vôtre.",
+      videoTitle: "Pamoio en une minute",
       videoDescription:
         "Les outils que vous choisissez, ce que votre patient en fait entre deux consultations, et ce que vous retrouvez pour en reparler ensemble.",
       steps: [
@@ -87,7 +87,7 @@ export const fr = {
         },
         {
           title: "Vous en reparlez ensemble",
-          text: "Ses saisies vous attendent, datées et telles qu'il les a faites. Orekio affiche, vous interprétez.",
+          text: "Ses saisies vous attendent, datées et telles qu'il les a faites. Pamoio affiche, vous interprétez.",
         },
       ],
     },
@@ -122,7 +122,7 @@ export const fr = {
       },
     ],
     manifesto: {
-      eyebrow: "Ce qu'Orekio ne fera jamais",
+      eyebrow: "Ce qu'Pamoio ne fera jamais",
       text: "Les données sont affichées telles quelles. Leur interprétation, comme toute décision clinique, relève du praticien.",
     },
     trust: {
@@ -133,7 +133,7 @@ export const fr = {
         },
         {
           title: "Hébergement HDS en préparation",
-          text: "Orekio passe sur un hébergeur certifié Hébergeur de Données de Santé. L'hébergement actuel n'est pas encore certifié.",
+          text: "Pamoio passe sur un hébergeur certifié Hébergeur de Données de Santé. L'hébergement actuel n'est pas encore certifié.",
         },
       ],
       link: "Données et sécurité en détail",
@@ -144,7 +144,7 @@ export const fr = {
       more: "Vous avez d'autres questions ?",
       link: "Voir toute la FAQ",
     },
-    ctaSectionTitle: "Prêt à essayer Orekio avec vos patients ?",
+    ctaSectionTitle: "Prêt à essayer Pamoio avec vos patients ?",
     ctaSectionDescription:
       `${OFFERS.founders.freeMonths} mois gratuits et un tarif fondateurs, réservés aux ${OFFERS.founders.seats} premiers inscrits.`,
     ctaSectionButton: "Essayer gratuitement",
@@ -167,7 +167,7 @@ export const fr = {
     eyebrow: "Fonctionnalités",
     heading: "Ce que vous pouvez confier à votre patient.",
     description:
-      "Vous disposez d'une bibliothèque d'outils. Selon le diagnostic et le moment du suivi, vous ouvrez à chaque patient ceux qui lui correspondent, depuis votre espace web ; il les retrouve sur son téléphone. Chaque module affiche des données brutes : Orekio les restitue, vous les interprétez.",
+      "Vous disposez d'une bibliothèque d'outils. Selon le diagnostic et le moment du suivi, vous ouvrez à chaque patient ceux qui lui correspondent, depuis votre espace web ; il les retrouve sur son téléphone. Chaque module affiche des données brutes : Pamoio les restitue, vous les interprétez.",
     categories: [
       {
         title: "S'exercer",
@@ -477,20 +477,20 @@ export const fr = {
   about: {
     pageTitle: "À propos",
     metaDescription:
-      "Orekio est un carnet de bord numérique qui accompagne la relation entre un praticien et son patient, entre les consultations.",
+      "Pamoio est un carnet de bord numérique qui accompagne la relation entre un praticien et son patient, entre les consultations.",
     eyebrow: "À propos",
-    heading: "Orekio est né en consultation.",
+    heading: "Pamoio est né en consultation.",
     paragraph1:
-      "Tout praticien connaît la scène. Une feuille d'exercice remise en fin de rendez-vous, un agenda du sommeil photocopié, un questionnaire à rapporter. Au rendez-vous suivant, la feuille est restée dans un tiroir, ou revient à moitié remplie, et l'on reconstruit de mémoire ce qui s'est passé. Orekio est parti de là : mettre sur le téléphone du patient les outils courants de la psychiatrie et de la psychologie. Il les utilise entre deux rendez-vous, et vous les relisez avec lui au rendez-vous suivant, en libéral comme à l'hôpital.",
+      "Tout praticien connaît la scène. Une feuille d'exercice remise en fin de rendez-vous, un agenda du sommeil photocopié, un questionnaire à rapporter. Au rendez-vous suivant, la feuille est restée dans un tiroir, ou revient à moitié remplie, et l'on reconstruit de mémoire ce qui s'est passé. Pamoio est parti de là : mettre sur le téléphone du patient les outils courants de la psychiatrie et de la psychologie. Il les utilise entre deux rendez-vous, et vous les relisez avec lui au rendez-vous suivant, en libéral comme à l'hôpital.",
     paragraph2:
-      "Vous invitez votre patient par email, puis vous ouvrez l'accès aux outils un à un, selon les besoins de la consultation : agenda du sommeil, colonnes de Beck, PHQ-9, plan de sécurité, et bien d'autres. Il les utilise depuis son téléphone, même sans connexion. Ce qu'il saisit vous attend pour le prochain rendez-vous, tel quel. Orekio restitue, la lecture clinique reste vôtre.",
+      "Vous invitez votre patient par email, puis vous ouvrez l'accès aux outils un à un, selon les besoins de la consultation : agenda du sommeil, colonnes de Beck, PHQ-9, plan de sécurité, et bien d'autres. Il les utilise depuis son téléphone, même sans connexion. Ce qu'il saisit vous attend pour le prochain rendez-vous, tel quel. Pamoio restitue, la lecture clinique reste vôtre.",
     paragraph3:
-      "Orekio est conçu par deux personnes : un infirmier en pratique avancée en psychiatrie, qui porte les choix cliniques, et un développeur, qui porte le produit. Orekio ne vend aucune donnée et n'affiche aucune publicité.",
+      "Pamoio est conçu par deux personnes : un infirmier en pratique avancée en psychiatrie, qui porte les choix cliniques, et un développeur, qui porte le produit. Pamoio ne vend aucune donnée et n'affiche aucune publicité.",
     boxTitle: "Un carnet de bord, pas un dispositif médical",
     boxText:
-      "Orekio est conçu comme un carnet de bord numérique, et non comme un dispositif médical. L'application se limite à afficher : un chiffre brut, un historique neutre, un score sans interprétation. Aucun seuil, aucun signal, aucune comparaison à une norme. La lecture clinique vous appartient.",
+      "Pamoio est conçu comme un carnet de bord numérique, et non comme un dispositif médical. L'application se limite à afficher : un chiffre brut, un historique neutre, un score sans interprétation. Aucun seuil, aucun signal, aucune comparaison à une norme. La lecture clinique vous appartient.",
     paragraph4:
-      "Les saisies de vos patients sont des données de santé au sens de l'article 9 du RGPD. Le patient peut arrêter leur partage, et demander l'export ou l'effacement de ses données à tout moment. Orekio passe sur un hébergement certifié données de santé (HDS) : le passage est en préparation, et l'hébergement actuel n'est pas encore certifié.",
+      "Les saisies de vos patients sont des données de santé au sens de l'article 9 du RGPD. Le patient peut arrêter leur partage, et demander l'export ou l'effacement de ses données à tout moment. Pamoio passe sur un hébergement certifié données de santé (HDS) : le passage est en préparation, et l'hébergement actuel n'est pas encore certifié.",
   },
 
   demo: {
@@ -541,7 +541,7 @@ export const fr = {
         },
         {
           title: "Ni vente, ni publicité",
-          text: "Orekio ne vend aucune donnée, n'affiche aucune publicité et n'envoie de lui-même à l'assistant IA aucune donnée de vos patients.",
+          text: "Pamoio ne vend aucune donnée, n'affiche aucune publicité et n'envoie de lui-même à l'assistant IA aucune donnée de vos patients.",
         },
       ],
     },
@@ -619,17 +619,17 @@ export const fr = {
   contact: {
     pageTitle: "Contact",
     metaDescription:
-      "Contactez l'équipe Orekio pour une question ou une démonstration.",
+      "Contactez l'équipe Pamoio pour une question ou une démonstration.",
     eyebrow: "Contact",
     heading: "Une question, ou envie d'une démonstration ?",
     description: [
-      "Écrivez-nous en une ligne : votre métier, et ce que vous attendez d'Orekio. Nous répondons personnellement. Pour commencer tout de suite, le compte se crée sur ",
+      "Écrivez-nous en une ligne : votre métier, et ce que vous attendez d'Pamoio. Nous répondons personnellement. Pour commencer tout de suite, le compte se crée sur ",
       { href: "https://orekio.app", text: "orekio.app", external: true },
       ". Beaucoup de réponses sont déjà dans la ",
       { href: "/fr/faq", text: "FAQ" },
       ".",
     ] as Segment[],
-    email: "contact@orekio.app",
+    email: "contact@pamoio.com",
   },
 
   notFound: {
@@ -642,11 +642,11 @@ export const fr = {
   blog: {
     pageTitle: "Blog",
     metaDescription:
-      "Le blog d'Orekio : des outils expliqués aux praticiens, ce qu'en dit la littérature et ce qu'Orekio en fait.",
+      "Le blog d'Pamoio : des outils expliqués aux praticiens, ce qu'en dit la littérature et ce qu'Pamoio en fait.",
     eyebrow: "Blog",
     heading: "Des outils, expliqués aux praticiens qui les confient.",
     intro:
-      "Chaque article décrit un outil, ce qu'en dit la littérature, et ce qu'Orekio en fait. Avec les sources.",
+      "Chaque article décrit un outil, ce qu'en dit la littérature, et ce qu'Pamoio en fait. Avec les sources.",
     empty: "Les premiers articles arrivent bientôt.",
     readMore: "Lire l’article →",
     by: "Par",
@@ -664,7 +664,7 @@ export const fr = {
 
   mentionsLegales: {
     pageTitle: "Mentions légales",
-    metaDescription: "Mentions légales du site Orekio.",
+    metaDescription: "Mentions légales du site Pamoio.",
     eyebrow: "Mentions légales",
     heading: "Mentions légales",
     sections: [
@@ -672,6 +672,7 @@ export const fr = {
         heading: "Éditeur du site",
         lines: [
           ["OREKIO, société par actions simplifiée (SAS) au capital de 500 €"],
+          ["Nom commercial : Pamoio"],
           ["Siège social : 101 rue Gabriel Péri, bâtiment C, 94270 Le Kremlin-Bicêtre, France"],
           ["Immatriculée au RCS de Créteil sous le numéro 130 344 369"],
           ["Directeur de la publication : Guillaume Zarb, Président"],
@@ -693,7 +694,7 @@ export const fr = {
         heading: "Propriété intellectuelle",
         lines: [
           [
-            "L'ensemble des contenus présents sur ce site (textes, logos, marques, graphismes) est la propriété de Orekio, sauf mention contraire, et ne peut être reproduit sans autorisation préalable.",
+            "L'ensemble des contenus présents sur ce site (textes, logos, marques, graphismes) est la propriété de Pamoio, sauf mention contraire, et ne peut être reproduit sans autorisation préalable.",
           ],
         ] as Segment[][],
       },
@@ -713,7 +714,7 @@ export const fr = {
   confidentialite: {
     pageTitle: "Confidentialité",
     metaDescription:
-      "Comment Orekio collecte, utilise et protège les données personnelles et de santé de ses utilisateurs.",
+      "Comment Pamoio collecte, utilise et protège les données personnelles et de santé de ses utilisateurs.",
     eyebrow: "Confidentialité",
     heading: "Politique de confidentialité",
     sections: [
@@ -721,10 +722,10 @@ export const fr = {
         heading: "Qui est responsable des données",
         lines: [
           [
-            "Pour les données des patients (identité, saisies, notes du praticien, carnet de consultation), le praticien est responsable de traitement : il décide d'ouvrir un suivi et quels outils confier. Orekio agit comme son sous-traitant, au sens de l'article 28 du RGPD : il traite ces données pour son compte et sur ses instructions.",
+            "Pour les données des patients (identité, saisies, notes du praticien, carnet de consultation), le praticien est responsable de traitement : il décide d'ouvrir un suivi et quels outils confier. Pamoio agit comme son sous-traitant, au sens de l'article 28 du RGPD : il traite ces données pour son compte et sur ses instructions.",
           ],
           [
-            "Pour le compte et l'abonnement du praticien, les demandes adressées à l'équipe et le site pamoio.com, Orekio est responsable de traitement.",
+            "Pour le compte et l'abonnement du praticien, les demandes adressées à l'équipe et le site pamoio.com, Pamoio est responsable de traitement.",
           ],
           [
             "Pour toute question, contactez : ",
@@ -790,7 +791,7 @@ export const fr = {
         heading: "Sous-traitants",
         lines: [
           [
-            "Orekio fait appel aux prestataires suivants, chacun pour une tâche précise :",
+            "Pamoio fait appel aux prestataires suivants, chacun pour une tâche précise :",
           ],
           [
             "Supabase : base de données, authentification et photos de profil (Paris).",
@@ -816,16 +817,16 @@ export const fr = {
         heading: "Assistant IA du praticien",
         lines: [
           [
-            "Dans l'application web, le praticien peut poser des questions à un assistant IA sur l'utilisation d'Orekio. L'assistant s'appuie sur un modèle d'Anthropic, qui agit comme sous-traitant. Il est réservé aux praticiens : l'application du patient n'en comporte pas.",
+            "Dans l'application web, le praticien peut poser des questions à un assistant IA sur l'utilisation d'Pamoio. L'assistant s'appuie sur un modèle d'Anthropic, qui agit comme sous-traitant. Il est réservé aux praticiens : l'application du patient n'en comporte pas.",
           ],
           [
-            "Orekio n'envoie de lui-même à l'IA aucune donnée des patients : ni nom, ni saisies, ni scores, ni notes. Quand le praticien demande une information sur un patient, c'est Orekio qui la lit et l'affiche ; elle ne part jamais vers le modèle. Le modèle reçoit le guide d'utilisation, le catalogue des modules et des champs, le nom de l'écran ouvert, le module affiché, le fait qu'une fiche est ouverte (sans dire laquelle), la date du jour, et les questions de la conversation. Un second modèle d'Anthropic contrôle la question et toute réponse libre avant l'affichage. Les noms des patients et des invités qu'Orekio reconnaît, et toute adresse e-mail, sont retirés des questions avant l'envoi. Le reste part tel qu'il est écrit : une situation clinique décrite en toutes lettres, ou un nom seul écrit en minuscules, mal orthographié ou absent de la liste, n'est pas reconnu. Il est demandé au praticien de ne pas écrire de données de patient dans ses questions, hormis le nom complet ou l'alias pour préparer un geste.",
+            "Pamoio n'envoie de lui-même à l'IA aucune donnée des patients : ni nom, ni saisies, ni scores, ni notes. Quand le praticien demande une information sur un patient, c'est Pamoio qui la lit et l'affiche ; elle ne part jamais vers le modèle. Le modèle reçoit le guide d'utilisation, le catalogue des modules et des champs, le nom de l'écran ouvert, le module affiché, le fait qu'une fiche est ouverte (sans dire laquelle), la date du jour, et les questions de la conversation. Un second modèle d'Anthropic contrôle la question et toute réponse libre avant l'affichage. Les noms des patients et des invités qu'Pamoio reconnaît, et toute adresse e-mail, sont retirés des questions avant l'envoi. Le reste part tel qu'il est écrit : une situation clinique décrite en toutes lettres, ou un nom seul écrit en minuscules, mal orthographié ou absent de la liste, n'est pas reconnu. Il est demandé au praticien de ne pas écrire de données de patient dans ses questions, hormis le nom complet ou l'alias pour préparer un geste.",
           ],
           [
-            "Anthropic est situé aux États-Unis. Le transfert est encadré par les clauses contractuelles types de la Commission européenne, intégrées à son contrat de sous-traitance. Anthropic a confirmé appliquer à Orekio la conservation zéro : les requêtes et les réponses ne sont pas conservées une fois la réponse rendue, et ne servent pas à entraîner ses modèles. Anthropic prévoit deux exceptions : une obligation légale, et la lutte contre les abus, pour laquelle un contenu signalé peut être gardé jusqu'à deux ans et le résultat de ses contrôles de sécurité est conservé.",
+            "Anthropic est situé aux États-Unis. Le transfert est encadré par les clauses contractuelles types de la Commission européenne, intégrées à son contrat de sous-traitance. Anthropic a confirmé appliquer à Pamoio la conservation zéro : les requêtes et les réponses ne sont pas conservées une fois la réponse rendue, et ne servent pas à entraîner ses modèles. Anthropic prévoit deux exceptions : une obligation légale, et la lutte contre les abus, pour laquelle un contenu signalé peut être gardé jusqu'à deux ans et le résultat de ses contrôles de sécurité est conservé.",
           ],
           [
-            "Orekio ne conserve ni les questions ni les réponses : la conversation n'existe que dans le navigateur du praticien et s'efface quand il ferme la fenêtre de l'assistant. Orekio conserve 13 mois, sans aucun texte, le nombre de questions de chaque praticien, leur coût, un identifiant de conversation, le type et le sujet de chaque réponse (des listes fermées) et l'avis donné par le praticien. Si le praticien choisit de signaler une question restée sans réponse, son texte est transmis à l'équipe comme une demande de support.",
+            "Pamoio ne conserve ni les questions ni les réponses : la conversation n'existe que dans le navigateur du praticien et s'efface quand il ferme la fenêtre de l'assistant. Pamoio conserve 13 mois, sans aucun texte, le nombre de questions de chaque praticien, leur coût, un identifiant de conversation, le type et le sujet de chaque réponse (des listes fermées) et l'avis donné par le praticien. Si le praticien choisit de signaler une question restée sans réponse, son texte est transmis à l'équipe comme une demande de support.",
           ],
         ] as Segment[][],
       },
@@ -855,7 +856,7 @@ export const fr = {
           [
             "Un patient exerce ses droits sur ses données de suivi auprès de son praticien. Il peut aussi les exporter et les supprimer lui-même depuis l'application (voir la page ",
             { href: "/fr/account-deletion", text: "Suppression de compte" },
-            "). Orekio assiste le praticien dans ses réponses.",
+            "). Pamoio assiste le praticien dans ses réponses.",
           ],
           [
             "Conformément au RGPD, vous disposez d'un droit d'accès, de rectification, d'effacement, de limitation, d'opposition et de portabilité sur vos données, ainsi que du droit de retirer votre consentement à tout moment. Pour exercer ces droits, contactez ",
@@ -872,7 +873,7 @@ export const fr = {
   cgu: {
     pageTitle: "Conditions générales d'utilisation",
     metaDescription:
-      "Conditions générales d'utilisation du service Orekio pour les praticiens et leurs patients.",
+      "Conditions générales d'utilisation du service Pamoio pour les praticiens et leurs patients.",
     eyebrow: "CGU",
     heading: "Conditions générales d'utilisation",
     sections: [
@@ -880,7 +881,7 @@ export const fr = {
         heading: "1. Objet",
         lines: [
           [
-            "Les présentes conditions générales d'utilisation (CGU) définissent les modalités d'accès et d'utilisation du service Orekio, carnet de bord numérique destiné à faciliter le suivi thérapeutique entre un praticien et son patient. Orekio n'est pas un dispositif médical au sens du règlement (UE) 2017/745 (voir la page ",
+            "Les présentes conditions générales d'utilisation (CGU) définissent les modalités d'accès et d'utilisation du service Pamoio, carnet de bord numérique destiné à faciliter le suivi thérapeutique entre un praticien et son patient. Pamoio n'est pas un dispositif médical au sens du règlement (UE) 2017/745 (voir la page ",
             { href: "/fr/a-propos", text: "À propos" },
             ").",
           ],
@@ -890,7 +891,7 @@ export const fr = {
         heading: "2. Accès au service",
         lines: [
           [
-            "Le praticien crée son compte lui-même. Il déclare son titre professionnel, accepte les présentes CGU et confirme son adresse e-mail. La double authentification lui est proposée. Il garantit exercer légalement la profession déclarée ; Orekio peut lui en demander la preuve.",
+            "Le praticien crée son compte lui-même. Il déclare son titre professionnel, accepte les présentes CGU et confirme son adresse e-mail. La double authentification lui est proposée. Il garantit exercer légalement la profession déclarée ; Pamoio peut lui en demander la preuve.",
           ],
           [
             "Le praticien accède au service sur abonnement (voir la page ",
@@ -909,10 +910,10 @@ export const fr = {
         heading: "3. Obligations des utilisateurs",
         lines: [
           [
-            "Le praticien s'engage à utiliser Orekio dans le seul cadre d'un suivi thérapeutique réel, et avec le consentement de son patient. Orekio ne remplace pas le dossier du patient, que le praticien tient selon ses obligations professionnelles. Le patient s'engage à fournir des informations sincères.",
+            "Le praticien s'engage à utiliser Pamoio dans le seul cadre d'un suivi thérapeutique réel, et avec le consentement de son patient. Pamoio ne remplace pas le dossier du patient, que le praticien tient selon ses obligations professionnelles. Le patient s'engage à fournir des informations sincères.",
           ],
           [
-            "Chacun garde ses identifiants confidentiels, n'utilise que son propre compte et prévient Orekio sans délai s'il soupçonne un accès non autorisé (",
+            "Chacun garde ses identifiants confidentiels, n'utilise que son propre compte et prévient Pamoio sans délai s'il soupçonne un accès non autorisé (",
             email,
             ").",
           ],
@@ -925,7 +926,7 @@ export const fr = {
         heading: "4. Propriété intellectuelle",
         lines: [
           [
-            "Le service, sa marque et ses contenus restent la propriété exclusive de Orekio. Les données saisies par les utilisateurs (agenda du sommeil, réponses aux échelles, etc.) restent leur propriété.",
+            "Le service, sa marque et ses contenus restent la propriété exclusive de Pamoio. Les données saisies par les utilisateurs (agenda du sommeil, réponses aux échelles, etc.) restent leur propriété.",
           ],
         ] as Segment[][],
       },
@@ -933,16 +934,16 @@ export const fr = {
         heading: "5. Responsabilité",
         lines: [
           [
-            "Orekio restitue les données saisies telles quelles et ne se substitue à aucun avis médical. Le praticien reste seul juge de leur lecture et des décisions de soin.",
+            "Pamoio restitue les données saisies telles quelles et ne se substitue à aucun avis médical. Le praticien reste seul juge de leur lecture et des décisions de soin.",
           ],
           [
-            "Orekio n'est pas un service d'urgence : personne ne surveille les saisies en temps réel, et aucune saisie ne déclenche d'alerte. La cloche du praticien signale seulement certains actes, sans leur contenu. En cas d'urgence, appelez le 15 ou le 112 ; en cas de pensées suicidaires, le 3114.",
+            "Pamoio n'est pas un service d'urgence : personne ne surveille les saisies en temps réel, et aucune saisie ne déclenche d'alerte. La cloche du praticien signale seulement certains actes, sans leur contenu. En cas d'urgence, appelez le 15 ou le 112 ; en cas de pensées suicidaires, le 3114.",
           ],
           [
-            "Orekio met en œuvre des moyens raisonnables pour que le service reste disponible et sûr, sans garantir une disponibilité continue : une maintenance ou une panne peut l'interrompre. Sur le téléphone, le patient peut continuer à saisir hors connexion.",
+            "Pamoio met en œuvre des moyens raisonnables pour que le service reste disponible et sûr, sans garantir une disponibilité continue : une maintenance ou une panne peut l'interrompre. Sur le téléphone, le patient peut continuer à saisir hors connexion.",
           ],
           [
-            "Orekio répond de ses manquements dans les conditions du droit commun. Envers le praticien, sa responsabilité se limite aux dommages directs et prévisibles. Rien dans ces CGU n'exclut la responsabilité d'Orekio en cas de faute lourde ou intentionnelle, ni dans les cas où la loi interdit de la limiter. Aucune partie ne répond d'un manquement dû à un cas de force majeure (article 1218 du Code civil).",
+            "Pamoio répond de ses manquements dans les conditions du droit commun. Envers le praticien, sa responsabilité se limite aux dommages directs et prévisibles. Rien dans ces CGU n'exclut la responsabilité d'Pamoio en cas de faute lourde ou intentionnelle, ni dans les cas où la loi interdit de la limiter. Aucune partie ne répond d'un manquement dû à un cas de force majeure (article 1218 du Code civil).",
           ],
         ] as Segment[][],
       },
@@ -950,7 +951,7 @@ export const fr = {
         heading: "6. Assistant IA",
         lines: [
           [
-            "Le service comprend, pour les praticiens et dans l'application web, un assistant IA qui aide à utiliser Orekio : il explique l'application et le calcul d'un score, guide pas à pas, propose d'ouvrir un écran et prépare certaines actions.",
+            "Le service comprend, pour les praticiens et dans l'application web, un assistant IA qui aide à utiliser Pamoio : il explique l'application et le calcul d'un score, guide pas à pas, propose d'ouvrir un écran et prépare certaines actions.",
           ],
           [
             "L'assistant est paramétré et filtré pour ne donner aucun avis clinique, n'interpréter aucune donnée et ne recommander aucun module. Ses réponses peuvent comporter des erreurs ; l'appréciation clinique reste celle du praticien.",
@@ -959,7 +960,7 @@ export const fr = {
             "Aucune action préparée par l'assistant n'est enregistrée sans que le praticien clique sur « Confirmer ». Le praticien reste responsable des actions qu'il confirme.",
           ],
           [
-            "Le praticien s'engage à ne décrire dans l'assistant aucune situation clinique ni aucune donnée de santé. Pour préparer un geste, il peut désigner un patient par son nom complet ou son alias, qu'Orekio retire de la question.",
+            "Le praticien s'engage à ne décrire dans l'assistant aucune situation clinique ni aucune donnée de santé. Pour préparer un geste, il peut désigner un patient par son nom complet ou son alias, qu'Pamoio retire de la question.",
           ],
           [
             "Le nombre de questions est limité. L'assistant peut être suspendu à tout moment.",
@@ -1000,7 +1001,7 @@ export const fr = {
             "Au terme du gel, les suivis du praticien sont effacés ; son compte reste, et un nouvel abonnement lui rend l'accès. Un patient suivi par un autre praticien perd sa relation avec celui-ci et les modules que lui seul suivait, avec leurs saisies ; un patient qui n'a plus aucun praticien est effacé. Un patient dont tous les praticiens sont gelés en est prévenu dans l'application dans les 30 jours qui précèdent, et peut exporter ses données.",
           ],
           [
-            "Orekio peut suspendre ou fermer un compte en cas de manquement grave à ces CGU, après un avertissement, sauf urgence ou obligation légale. Orekio préviendra les utilisateurs avant toute fin définitive du service et leur laissera le temps d'exporter leurs données.",
+            "Pamoio peut suspendre ou fermer un compte en cas de manquement grave à ces CGU, après un avertissement, sauf urgence ou obligation légale. Pamoio préviendra les utilisateurs avant toute fin définitive du service et leur laissera le temps d'exporter leurs données.",
           ],
         ] as Segment[][],
       },
@@ -1012,7 +1013,7 @@ export const fr = {
             { href: "/fr/confidentialite", text: "politique de confidentialité" },
             ".",
           ],
-          ["Orekio ne vend aucune donnée et n'affiche aucune publicité."],
+          ["Pamoio ne vend aucune donnée et n'affiche aucune publicité."],
         ] as Segment[][],
       },
       {
@@ -1033,17 +1034,17 @@ export const fr = {
   accountDeletion: {
     pageTitle: "Suppression de compte",
     metaDescription:
-      "Comment supprimer votre compte Orekio et l'ensemble des données associées.",
+      "Comment supprimer votre compte Pamoio et l'ensemble des données associées.",
     eyebrow: "Suppression de compte",
-    heading: "Supprimer votre compte Orekio et vos données",
+    heading: "Supprimer votre compte Pamoio et vos données",
     noticeBox:
-      "Vous pouvez supprimer votre compte Orekio et toutes les données associées à tout moment, depuis l'application mobile ou par e-mail. Cette page décrit la procédure et le devenir de vos données.",
+      "Vous pouvez supprimer votre compte Pamoio et toutes les données associées à tout moment, depuis l'application mobile ou par e-mail. Cette page décrit la procédure et le devenir de vos données.",
     sections: [
       {
         heading: "Comment demander la suppression",
         lines: [
           [
-            "Dans l'application mobile Orekio, ouvrez l'onglet Profil, section « Mes données », puis appuyez sur « Supprimer mon compte et mes données » et confirmez. La suppression est immédiate et définitive.",
+            "Dans l'application mobile Pamoio, ouvrez l'onglet Profil, section « Mes données », puis appuyez sur « Supprimer mon compte et mes données » et confirmez. La suppression est immédiate et définitive.",
           ],
           [
             "Si vous n'avez plus accès à l'application, écrivez à ",

@@ -1,11 +1,11 @@
 // L'offre commerciale, seule source du site : les textes fr et en s'en déduisent.
-// La décision vit dans l'épic du tunnel (OrekioOrg/Orekio#2378) et la spécification
+// La décision vit dans l'épic du tunnel (OrekioOrg/Pamoio#2378) et la spécification
 // (§ 3.4) ; dans l'app, les plafonds dans `billing/domain/offers.ts` et les prix chez Stripe.
 // Une offre qui change se change ici, et se confronte à ces deux endroits.
 
 /**
  * Les prix sont en centimes, sans TVA : la vente est en franchise en base (TVA non applicable,
- * art. 293 B du CGI, OrekioOrg/Orekio#2897). Ni TTC ni HT ne se disent.
+ * art. 293 B du CGI, OrekioOrg/Pamoio#2897). Ni TTC ni HT ne se disent.
  */
 export const OFFERS = {
   zelai: { maxPatients: 30, month: 2999, year: 32989 },

@@ -1,6 +1,6 @@
-# Orekio — Site vitrine public
+# Pamoio — Site vitrine public
 
-Site vitrine de l'application [Orekio](https://github.com/OrekioOrg/Orekio) :
+Site vitrine de l'application [Pamoio](https://github.com/OrekioOrg/Pamoio) :
 présentation, fonctionnalités, tarifs et abonnement à la plateforme.
 
 ## Stack
@@ -8,7 +8,7 @@ présentation, fonctionnalités, tarifs et abonnement à la plateforme.
 - [Next.js 16](https://nextjs.org) (App Router, Turbopack)
 - TypeScript
 - Tailwind CSS v4
-- Polices et couleurs alignées sur la [charte graphique Orekio](https://github.com/OrekioOrg/Orekio/blob/main/docs/charte-graphique.md)
+- Polices et couleurs alignées sur la [charte graphique Pamoio](https://github.com/OrekioOrg/Pamoio/blob/main/docs/charte-graphique.md)
   (Outfit, IBM Plex Mono, teal `#1A6B63` / `#123F3A`)
 
 ## Développement
