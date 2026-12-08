@@ -13,7 +13,7 @@ const nextConfig: NextConfig = {
     // supplies the full <html lang> document for unmatched URLs instead.
     globalNotFound: true,
   },
-  // GitHub Pages serves this project from /orekio-public-website/
+  // Without a custom domain, GitHub Pages serves this project from /<repo-name>/
   // (no custom domain configured), so every asset/link needs that prefix.
   basePath,
   assetPrefix: basePath ? `${basePath}/` : "",

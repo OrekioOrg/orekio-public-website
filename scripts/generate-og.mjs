@@ -3,7 +3,7 @@
 // Committed as a static asset because GitHub Pages would serve a
 // code-generated opengraph-image route without a .png extension / MIME type.
 //
-// Charte : aplat vert profond (pas de dégradé), le symbole Orekio, le titre de
+// Charte : aplat vert profond (pas de dégradé), le symbole Pamoio, le titre de
 // l'accueil mot pour mot. Vocabulaire : consultation, rendez-vous, jamais
 // « séance ». Aucun tiret long.
 import { ImageResponse } from "next/og.js";
@@ -11,7 +11,7 @@ import { readFile, writeFile } from "node:fs/promises";
 
 const box = (style, children) => ({ type: "div", props: { style, children } });
 
-const symbol = await readFile(new URL("../public/brand/orekio-symbole-nav.svg", import.meta.url));
+const symbol = await readFile(new URL("../public/brand/pamoio-symbole-nav.svg", import.meta.url));
 const symbolSrc = `data:image/svg+xml;base64,${symbol.toString("base64")}`;
 
 const res = new ImageResponse(
@@ -30,13 +30,13 @@ const res = new ImageResponse(
     [
       box({ display: "flex", alignItems: "center", gap: 24 }, [
         { type: "img", props: { src: symbolSrc, width: 76, height: 76 } },
-        box({ fontSize: 46, fontWeight: 500, letterSpacing: -1 }, "Orekio"),
+        box({ fontSize: 46, fontWeight: 500, letterSpacing: -1 }, "Pamoio"),
       ]),
       box({ display: "flex", flexDirection: "column", gap: 28 }, [
         box({ fontSize: 62, fontWeight: 600, lineHeight: 1.12, maxWidth: 980 },
           "Votre accompagnement en santé mentale entre les consultations."),
         box({ fontSize: 28, color: "#cfeae7", maxWidth: 940 },
-          "Un carnet de bord numérique : Orekio affiche, le praticien interprète."),
+          "Un carnet de bord numérique : Pamoio affiche, le praticien interprète."),
       ]),
       box({ display: "flex", alignItems: "center", gap: 14, fontSize: 26, color: "#6bc9bf" }, "pamoio.com"),
     ],

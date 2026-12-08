@@ -7,7 +7,7 @@ import { locales, defaultLocale, type Locale } from "@/i18n/config";
 // orekio.app should 301-redirect to this origin at the DNS/host level.
 export const SITE_URL = "https://pamoio.com";
 
-export const SITE_NAME = "Orekio";
+export const SITE_NAME = "Pamoio";
 
 // The publishing company, as registered (Kbis). Feeds the Organization
 // JSON-LD so search engines tie the brand to the legal entity.
@@ -24,7 +24,7 @@ export const COMPANY = {
 
 // Official profiles of the brand elsewhere (LinkedIn, Instagram, app
 // stores…). Emitted as the Organization's `sameAs`, which is how Google
-// links them to the Orekio knowledge panel. Add each URL as it goes live.
+// links them to the Pamoio knowledge panel. Add each URL as it goes live.
 export const APP_URL = "https://orekio.app";
 
 // Every sign-up call to action on the site leads to the app's sign-up funnel.

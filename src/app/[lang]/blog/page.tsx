@@ -48,7 +48,7 @@ export default async function BlogIndexPage({
     <div className="mx-auto max-w-4xl px-6 py-16">
       <JsonLd
         data={breadcrumbSchema([
-          { name: "Orekio", url: absoluteUrl(lang) },
+          { name: "Pamoio", url: absoluteUrl(lang) },
           { name: dict.pageTitle, url: absoluteUrl(lang, "/blog") },
         ])}
       />

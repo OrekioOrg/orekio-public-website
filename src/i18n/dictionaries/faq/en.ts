@@ -6,11 +6,11 @@ const { zelai, mendi, founders } = OFFERS;
 export const faqEn: FaqCopy = {
   pageTitle: "Frequently asked questions",
   metaDescription:
-    "Answers about Orekio: tools, the patient app, data and hosting, pricing, free trial and cancellation.",
+    "Answers about Pamoio: tools, the patient app, data and hosting, pricing, free trial and cancellation.",
   eyebrow: "FAQ",
   heading: "Your questions, precise answers.",
   intro:
-    "What Orekio does, what it does not do, where the data goes and what it costs.",
+    "What Pamoio does, what it does not do, where the data goes and what it costs.",
   categoriesLabel: "Topics",
   searchLabel: "Search the questions",
   searchPlaceholder: "Search: hosting, reminders, trial…",
@@ -21,26 +21,26 @@ export const faqEn: FaqCopy = {
     title: "Your question is not here?",
     text: [
       "Write to ",
-      { href: "mailto:contact@orekio.app", text: "contact@orekio.app", external: true },
+      { href: "mailto:contact@pamoio.com", text: "contact@pamoio.com", external: true },
       ": we answer personally.",
     ],
   },
   sections: [
     {
       id: "discover",
-      title: "Discovering Orekio",
+      title: "Discovering Pamoio",
       questions: [
         {
-          id: "what-is-orekio",
-          question: "What is Orekio?",
+          id: "what-is-pamoio",
+          question: "What is Pamoio?",
           answer: [
-            ["Orekio is a digital logbook for mental health follow-up, between appointments. It brings together a web space for you and a mobile app for your patient."],
+            ["Pamoio is a digital logbook for mental health follow-up, between appointments. It brings together a web space for you and a mobile app for your patient."],
             ["You open tools to your patient, they use them at home, and you go over them together at the next appointment."],
           ],
         },
         {
           id: "who-is-it-for",
-          question: "Who is Orekio for?",
+          question: "Who is Pamoio for?",
           answer: [
             ["Psychologists, psychiatrists, advanced practice nurses, nurses and general practitioners who follow patients for their mental health."],
           ],
@@ -54,23 +54,23 @@ export const faqEn: FaqCopy = {
         },
         {
           id: "medical-device",
-          question: "Is Orekio a medical device?",
+          question: "Is Pamoio a medical device?",
           answer: [
-            ["Orekio is designed as a digital logbook, not as a medical device. It displays a raw figure, a neutral history, a score without interpretation."],
+            ["Pamoio is designed as a digital logbook, not as a medical device. It displays a raw figure, a neutral history, a score without interpretation."],
             ["No threshold, no signal, no comparison to a norm. The clinical reading belongs to you."],
           ],
         },
         {
           id: "practice-software",
-          question: "Does Orekio replace my practice software or the patient record?",
+          question: "Does Pamoio replace my practice software or the patient record?",
           answer: [
-            ["No. Orekio manages neither your appointment calendar nor your invoicing. It does not replace the patient record, which you keep according to your professional obligations."],
+            ["No. Pamoio manages neither your appointment calendar nor your invoicing. It does not replace the patient record, which you keep according to your professional obligations."],
             ["It covers what happens between two appointments."],
           ],
         },
         {
           id: "team",
-          question: "Who builds Orekio?",
+          question: "Who builds Pamoio?",
           answer: [
             [
               "Two people: an advanced practice nurse in psychiatry, who makes the clinical choices, and a developer, who builds the product. ",
@@ -122,7 +122,7 @@ export const faqEn: FaqCopy = {
         },
         {
           id: "interpretation",
-          question: "Does Orekio interpret entries or scores?",
+          question: "Does Pamoio interpret entries or scores?",
           answer: [
             ["No. Entries are displayed as the patient made them. A scale score is calculated and shown as a figure, with no label and no threshold. Interpretation is yours."],
           ],
@@ -131,7 +131,7 @@ export const faqEn: FaqCopy = {
           id: "alerts",
           question: "Am I alerted if a patient is unwell?",
           answer: [
-            ["No. Orekio is not an emergency service: nobody monitors entries in real time, and no entry triggers an alert."],
+            ["No. Pamoio is not an emergency service: nobody monitors entries in real time, and no entry triggers an alert."],
             ["In an emergency in France, the patient calls 15 or 112; for suicidal thoughts, 3114."],
           ],
         },
@@ -139,7 +139,7 @@ export const faqEn: FaqCopy = {
           id: "messaging",
           question: "Can my patient write to me between two appointments?",
           answer: [
-            ["Orekio is not a messaging service. In the consultation notebook, your patient writes down the questions they want to ask you: you find them at the top of their file, for the next appointment."],
+            ["Pamoio is not a messaging service. In the consultation notebook, your patient writes down the questions they want to ask you: you find them at the top of their file, for the next appointment."],
             ["At the end of a consultation, you can leave them a summary and instructions to read again at home."],
           ],
         },
@@ -172,9 +172,9 @@ export const faqEn: FaqCopy = {
           id: "assistant",
           question: "What is the AI assistant for?",
           answer: [
-            ["In the web app, it explains Orekio, guides you step by step, finds a piece of information and prepares an action that you confirm. It gives no clinical advice."],
+            ["In the web app, it explains Pamoio, guides you step by step, finds a piece of information and prepares an action that you confirm. It gives no clinical advice."],
             [
-              "Orekio does not send the model any of your patients' data of its own accord; you are asked not to type any in your questions. ",
+              "Pamoio does not send the model any of your patients' data of its own accord; you are asked not to type any in your questions. ",
               { href: "/en/assistant", text: "Meet the assistant" },
               ".",
             ],
@@ -195,14 +195,14 @@ export const faqEn: FaqCopy = {
         },
         {
           id: "patient-sign-up",
-          question: "How does my patient join Orekio?",
+          question: "How does my patient join Pamoio?",
           answer: [
             ["They receive your invitation by email. The link opens a page where they choose their password; they then install the app and sign in."],
           ],
         },
         {
           id: "phones",
-          question: "Which devices does Orekio run on?",
+          question: "Which devices does Pamoio run on?",
           answer: [
             ["The patient app exists for iPhone and Android. Your practitioner space runs in a browser, with nothing to install."],
           ],
@@ -224,7 +224,7 @@ export const faqEn: FaqCopy = {
         },
         {
           id: "minors",
-          question: "Can I use Orekio with a patient who is a minor?",
+          question: "Can I use Pamoio with a patient who is a minor?",
           answer: [
             ["Yes, provided that before inviting them you collect the required consent from them and from those holding parental authority."],
           ],
@@ -274,9 +274,9 @@ export const faqEn: FaqCopy = {
           id: "data-roles",
           question: "Under the GDPR, who is responsible for my patients' data?",
           answer: [
-            ["You are. For follow-up data, the practitioner is the data controller and Orekio their processor: it processes the data on your behalf and on your instructions."],
+            ["You are. For follow-up data, the practitioner is the data controller and Pamoio their processor: it processes the data on your behalf and on your instructions."],
             [
-              "Orekio is the data controller for your account and subscription. ",
+              "Pamoio is the data controller for your account and subscription. ",
               { href: "/en/privacy", text: "Read the privacy policy" },
               ".",
             ],
@@ -298,7 +298,7 @@ export const faqEn: FaqCopy = {
           id: "data-sale",
           question: "Is data sold or used for advertising?",
           answer: [
-            ["No. Orekio sells no data and shows no advertising."],
+            ["No. Pamoio sells no data and shows no advertising."],
           ],
         },
         {
@@ -336,7 +336,7 @@ export const faqEn: FaqCopy = {
       questions: [
         {
           id: "price",
-          question: "How much does Orekio cost?",
+          question: "How much does Pamoio cost?",
           answer: [
             [`Zelai: ${eur(zelai.month)} per month, up to ${zelai.maxPatients} followed patients. Mendi: ${eur(mendi.month)} per month, unlimited patients. Both plans give access to every module and scale.`],
             [`Paid yearly, one month is free: ${eur(zelai.year)} for Zelai, ${eur(mendi.year)} for Mendi. VAT not applicable, article 293 B of the French General Tax Code.`],

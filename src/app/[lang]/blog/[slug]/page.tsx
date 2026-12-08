@@ -116,7 +116,7 @@ export default async function ArticlePage({
             inLanguage: lang,
           }),
           breadcrumbSchema([
-            { name: "Orekio", url: absoluteUrl(lang) },
+            { name: "Pamoio", url: absoluteUrl(lang) },
             { name: dict.pageTitle, url: absoluteUrl(lang, "/blog") },
             { name: article.title, url },
           ]),

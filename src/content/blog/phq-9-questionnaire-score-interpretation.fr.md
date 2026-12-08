@@ -1,9 +1,9 @@
 ---
 title: "Le PHQ-9 : questionnaire, score et lecture clinique"
-description: "Ce qu'est le PHQ-9, comment il se cote, ce que ses seuils indiquent, et ce qu'Orekio en fait : afficher, sans conclure."
+description: "Ce qu'est le PHQ-9, comment il se cote, ce que ses seuils indiquent, et ce qu'Pamoio en fait : afficher, sans conclure."
 date: "2026-09-08"
 updated: "2026-09-16"
-author: "L’équipe Orekio"
+author: "L’équipe Pamoio"
 tags: ["PHQ-9", "échelles cliniques", "dépression"]
 draft: false
 cover: "/blog/phq-9-questionnaire-score-interpretation.png"
@@ -28,17 +28,17 @@ Les paliers de l'étude de validation (Kroenke, Spitzer et Williams, 2001) sont 
 
 Ces chiffres restent un repère : le diagnostic demeure un acte clinique, posé en entretien. Le PHQ-9 complète cet entretien, qui garde le dernier mot. Toute réponse autre que 0 à l'item 9, qui porte sur les idées de mort ou d'auto-agression, appelle une évaluation directe du risque suicidaire en entretien.
 
-## Ce qu'Orekio en fait, et ce qui vous appartient
+## Ce qu'Pamoio en fait, et ce qui vous appartient
 
-Dans Orekio, le PHQ-9 est un module que vous ouvrez quand vous le jugez utile. Le patient le remplit depuis son téléphone, dans la traduction française pour la France reproduite au mot près. Au rendez-vous suivant, vous retrouvez le score total, le détail item par item, et les passations précédentes les unes sous les autres.
+Dans Pamoio, le PHQ-9 est un module que vous ouvrez quand vous le jugez utile. Le patient le remplit depuis son téléphone, dans la traduction française pour la France reproduite au mot près. Au rendez-vous suivant, vous retrouvez le score total, le détail item par item, et les passations précédentes les unes sous les autres.
 
-Orekio affiche le score et le détail des réponses, et s'arrête là. Il n'affiche aucune bande de sévérité, ne compare à aucune norme et n'émet aucun signal, y compris sur l'item 9. Ce choix est délibéré : Orekio est conçu comme un carnet de bord numérique, et non comme un dispositif médical (voir [À propos](/fr/a-propos)). La lecture clinique, la conduite à tenir et l'évaluation du risque suicidaire vous appartiennent entièrement.
+Pamoio affiche le score et le détail des réponses, et s'arrête là. Il n'affiche aucune bande de sévérité, ne compare à aucune norme et n'émet aucun signal, y compris sur l'item 9. Ce choix est délibéré : Pamoio est conçu comme un carnet de bord numérique, et non comme un dispositif médical (voir [À propos](/fr/a-propos)). La lecture clinique, la conduite à tenir et l'évaluation du risque suicidaire vous appartiennent entièrement.
 
-Concrètement, le PHQ-9 dans Orekio rend une donnée disponible, et la vigilance reste la vôtre : c'est vous qui organisez le cadre autour (rythme des passations, entretien, [plan de sécurité](/fr/blog/plan-de-securite-comment-le-construire) le cas échéant).
+Concrètement, le PHQ-9 dans Pamoio rend une donnée disponible, et la vigilance reste la vôtre : c'est vous qui organisez le cadre autour (rythme des passations, entretien, [plan de sécurité](/fr/blog/plan-de-securite-comment-le-construire) le cas échéant).
 
 ## En pratique
 
-Une première passation, dès le début de la prise en charge, donne une ligne de base. Beaucoup de praticiens le font repasser toutes les deux à quatre semaines, pendant un traitement ou une psychothérapie, comme support chiffré que le patient et vous regardez ensemble. C'est vous qui fixez le rythme, en consultation ; Orekio se contente d'afficher les passations les unes sous les autres.
+Une première passation, dès le début de la prise en charge, donne une ligne de base. Beaucoup de praticiens le font repasser toutes les deux à quatre semaines, pendant un traitement ou une psychothérapie, comme support chiffré que le patient et vous regardez ensemble. C'est vous qui fixez le rythme, en consultation ; Pamoio se contente d'afficher les passations les unes sous les autres.
 
 ## Sources
 

@@ -109,7 +109,7 @@ export const sections: Section[] = [
   },
   {
     id: "site",
-    title: "Le site orekio.fr",
+    title: "Le site pamoio.com",
     questions: [
       {
         id: "site_lu",
@@ -130,7 +130,7 @@ export const sections: Section[] = [
         type: "text",
         long: true,
         label:
-          "Avec vos propres mots et sans relire le site : qu'est-ce qu'Orekio, à quoi sert-il et à qui s'adresse-t-il ?",
+          "Avec vos propres mots et sans relire le site : qu'est-ce qu'Pamoio, à quoi sert-il et à qui s'adresse-t-il ?",
         help: "Une ou deux phrases suffisent.",
         required: true,
       },
@@ -348,7 +348,7 @@ export const sections: Section[] = [
       {
         id: "utiliserait",
         type: "single",
-        label: "Utiliseriez-vous Orekio avec vos patients ?",
+        label: "Utiliseriez-vous Pamoio avec vos patients ?",
         required: true,
         options: ["Oui", "Peut-être", "Non"],
       },
@@ -362,7 +362,7 @@ export const sections: Section[] = [
       {
         id: "recommandation",
         type: "scale",
-        label: "Recommanderiez-vous Orekio à un collègue ?",
+        label: "Recommanderiez-vous Pamoio à un collègue ?",
         min: 0,
         max: 10,
         minLabel: "Pas du tout",

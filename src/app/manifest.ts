@@ -6,7 +6,7 @@ export default function manifest(): MetadataRoute.Manifest {
     name: `${SITE_NAME}, l'armoire thérapeutique numérique`,
     short_name: SITE_NAME,
     description:
-      "Orekio relie le praticien et son patient entre les consultations : agenda du sommeil, échelles cliniques validées, plan de sécurité, et plus.",
+      "Pamoio relie le praticien et son patient entre les consultations : agenda du sommeil, échelles cliniques validées, plan de sécurité, et plus.",
     start_url: "/fr",
     display: "standalone",
     background_color: "#ffffff",

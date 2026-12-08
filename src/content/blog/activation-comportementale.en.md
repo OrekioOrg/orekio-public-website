@@ -1,9 +1,9 @@
 ---
 title: "Behavioural activation: activities that matter, between appointments"
-description: "Planning small activities linked to what matters to the patient, doing them, noting what they bring. What the method offers, and how Orekio brings it to life between appointments."
+description: "Planning small activities linked to what matters to the patient, doing them, noting what they bring. What the method offers, and how Pamoio brings it to life between appointments."
 date: "2026-10-14"
 updated: "2026-10-17"
-author: "The Orekio team"
+author: "The Pamoio team"
 tags: ["behavioural activation", "depression", "CBT"]
 draft: false
 cover: "/blog/activation-comportementale.png"
@@ -32,13 +32,13 @@ For you, it is concrete material for the consultation: what was done, what got s
 
 Evaluated in more than a hundred trials, behavioural activation does as well as the other psychotherapies for adult depression (Cuijpers et al., 2026), CBT included (Uphoff et al., 2020). Its strength lies in its simplicity: in the COBRA trial, workers without psychotherapy training delivered it with results equivalent to CBT provided by professionals (Richards et al., 2016). NICE recommends it as a first-line treatment and, for less severe depression, as guided self-help: the patient moves forward between appointments, while the practitioner encourages them and reviews progress with them.
 
-## What Orekio does with it, and what belongs to you
+## What Pamoio does with it, and what belongs to you
 
-In Orekio, behavioural activation is a module you open when you judge it useful; the patient finds it under the name "My activities". In consultation, you build with them, life area by life area, what matters and the activities attached to it, each ranked Easy, Medium or Hard. You can also offer them general ideas to complete the list.
+In Pamoio, behavioural activation is a module you open when you judge it useful; the patient finds it under the name "My activities". In consultation, you build with them, life area by life area, what matters and the activities attached to it, each ranked Easy, Medium or Hard. You can also offer them general ideas to complete the list.
 
 On their phone, even offline, the patient sees their week at a glance: one dot per activity, filled when done, outlined when planned. They plan an activity for a day, with a time they are encouraged to set, and can receive a regular reminder at the time chosen. When they tick it, they can rate from 0 to 10, if they wish, the pleasure felt and the sense of having accomplished something.
 
-At the next appointment, if they have agreed to share, you find a clear report, week by week and life area by life area: what was planned, what was done, their ratings and their words. The patient, for their part, sees what they have achieved, put simply ("3 done, 4 upcoming"), with no score and no judgement: an activity that could not happen remains something to pick up together. The clinical reading stays yours; Orekio is designed as a digital logbook serving the consultation (see [About](/en/about)).
+At the next appointment, if they have agreed to share, you find a clear report, week by week and life area by life area: what was planned, what was done, their ratings and their words. The patient, for their part, sees what they have achieved, put simply ("3 done, 4 upcoming"), with no score and no judgement: an activity that could not happen remains something to pick up together. The clinical reading stays yours; Pamoio is designed as a digital logbook serving the consultation (see [About](/en/about)).
 
 ## In practice
 

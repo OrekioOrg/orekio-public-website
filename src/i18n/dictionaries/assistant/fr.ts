@@ -104,24 +104,24 @@ const REFUSAL: DemoAnswer = {
 export const assistantFr: AssistantPageCopy = {
   pageTitle: "Assistant IA",
   metaDescription:
-    "L'assistant IA d'Orekio explique l'app, guide pas à pas, retrouve une information et prépare un geste que vous confirmez. Il affiche, il ne conclut jamais, et Orekio n'envoie de lui-même au modèle aucune donnée de vos patients.",
+    "L'assistant IA d'Pamoio explique l'app, guide pas à pas, retrouve une information et prépare un geste que vous confirmez. Il affiche, il ne conclut jamais, et Pamoio n'envoie de lui-même au modèle aucune donnée de vos patients.",
   eyebrow: "Assistant IA du praticien",
   headingLine1: "Posez la question.",
-  headingLine2: "Orekio vous montre.",
+  headingLine2: "Pamoio vous montre.",
   lede: "Une fenêtre qui vous suit d'écran en écran. Elle explique l'app, guide pas à pas, retrouve une information et prépare un geste.",
-  ledeStrong: "Elle affiche, elle ne conclut jamais, et Orekio n'envoie de lui-même au modèle aucune donnée de vos patients.",
+  ledeStrong: "Elle affiche, elle ne conclut jamais, et Pamoio n'envoie de lui-même au modèle aucune donnée de vos patients.",
   scope: "Sur l'app web du praticien. L'app du patient n'a pas d'assistant.",
   stats: [
     { value: "13", label: "formes de réponse" },
     { value: "12", label: "informations retrouvées" },
     { value: "6", label: "gestes à confirmer" },
-    { value: "0", label: "donnée patient ajoutée par Orekio" },
+    { value: "0", label: "donnée patient ajoutée par Pamoio" },
   ],
   demo: {
     ariaLabel: "Démonstration de l'assistant",
     windowTitle: "Assistant IA",
-    notice: "Vous échangez avec une IA. Ses réponses portent sur l'utilisation d'Orekio.",
-    placeholder: "Posez votre question sur Orekio",
+    notice: "Vous échangez avec une IA. Ses réponses portent sur l'utilisation d'Pamoio.",
+    placeholder: "Posez votre question sur Pamoio",
     waiting: "Réponse en cours",
     patientChip: "Camille M.",
     fictional: "Démonstration animée · patiente et données fictives",
@@ -154,7 +154,7 @@ export const assistantFr: AssistantPageCopy = {
     eyebrow: "Ce qu'il sait faire",
     title: "Une réponse dessinée pour chaque question",
     description:
-      "Le modèle ne rédige pas tout. Le plus souvent, il désigne : un parcours, un écran, un champ, une information. Orekio écrit alors la réponse avec ses propres libellés et lit les données lui-même, comme l'écran les lit.",
+      "Le modèle ne rédige pas tout. Le plus souvent, il désigne : un parcours, un écran, un champ, une information. Pamoio écrit alors la réponse avec ses propres libellés et lit les données lui-même, comme l'écran les lit.",
     tiles: [
       {
         tag: "Réponse libre",
@@ -370,7 +370,7 @@ export const assistantFr: AssistantPageCopy = {
     eyebrow: "Confidentialité",
     title: "Afficher, oui. Envoyer, non.",
     description:
-      "Orekio ne transmet de lui-même au modèle ni le nom de vos patients, ni leurs saisies, ni leurs scores, ni vos notes. Quand vous demandez une information sur un patient, c'est Orekio qui la lit et l'affiche. Les noms de vos patients et de vos invités, et toute adresse e-mail, sont retirés de votre question deux fois avant l'envoi : dans le navigateur, puis sur le serveur.",
+      "Pamoio ne transmet de lui-même au modèle ni le nom de vos patients, ni leurs saisies, ni leurs scores, ni vos notes. Quand vous demandez une information sur un patient, c'est Pamoio qui la lit et l'affiche. Les noms de vos patients et de vos invités, et toute adresse e-mail, sont retirés de votre question deux fois avant l'envoi : dans le navigateur, puis sur le serveur.",
     typedTitle: "Ce que vous tapez",
     sentTitle: "Ce qui part",
     question: [
@@ -380,10 +380,10 @@ export const assistantFr: AssistantPageCopy = {
       { text: "camille.m@exemple.fr", replacedBy: "cette adresse" },
     ],
     returnedTitle: "Ce qui revient",
-    returned: "Une proposition dans une forme fermée, vérifiée par le serveur : programmer le PHQ-9, le lundi à 09:00. Le patient vient de la fiche ou de votre question, reconnu par Orekio, jamais du modèle.",
+    returned: "Une proposition dans une forme fermée, vérifiée par le serveur : programmer le PHQ-9, le lundi à 09:00. Le patient vient de la fiche ou de votre question, reconnu par Pamoio, jamais du modèle.",
     receivedTitle: "Reçu par le modèle",
     received: "Les consignes, le guide d'usage, des listes fermées (modules, champs, parcours, actions), le nom de l'écran, le module affiché, si une fiche est ouverte, la date du jour et vos questions, sans les noms ni les adresses reconnus. Un second modèle contrôle la question et toute réponse libre.",
-    neverTitle: "Jamais transmis par Orekio",
+    neverTitle: "Jamais transmis par Pamoio",
     never: "L'adresse de la page, l'identifiant du patient, son nom, ses saisies, ses scores, ses notes, la liste de ce qu'il suit. Le résultat d'une carte reste dans votre navigateur.",
     limitTitle: "Une limite à connaître",
     limit: "Le reste de votre question part tel que vous l'écrivez. Aucun filtre ne reconnaît une situation clinique décrite en toutes lettres, ni un nom seul écrit en minuscules, mal orthographié ou absent de votre liste : n'écrivez pas de données de patient dans le champ.",
@@ -422,7 +422,7 @@ export const assistantFr: AssistantPageCopy = {
       { title: "Texte brut seulement", description: "Aucune balise, image ni lien venu du modèle n'est interprété." },
       { title: "Filtre de sortie", description: "Une réponse libre hors cadre est retirée avant d'être lue : « Cette réponse ne peut pas être affichée. »" },
       { title: "Mention IA", description: "« Vous échangez avec une IA », en tête de la conversation." },
-      { title: "Aucun texte conservé", description: "Orekio ne garde ni vos questions ni les réponses, seulement des compteurs sans texte, sauf une question que vous choisissez de signaler. La conversation vit dans l'onglet et la croix l'efface." },
+      { title: "Aucun texte conservé", description: "Pamoio ne garde ni vos questions ni les réponses, seulement des compteurs sans texte, sauf une question que vous choisissez de signaler. La conversation vit dans l'onglet et la croix l'efface." },
       { title: "Vos retours", description: "Deux pouces sous une réponse rendue, utile ou pas, en un geste." },
       { title: "Question signalée", description: "Sous un « je ne sais pas », vous relisez le texte et décidez de l'envoyer à l'équipe." },
       { title: "Toujours là", description: "Déplaçable, réductible en pilule, la fenêtre vous suit d'un écran à l'autre." },

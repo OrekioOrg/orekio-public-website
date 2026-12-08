@@ -1,9 +1,9 @@
 ---
 title: "The safety plan: what it is for and how to build it"
-description: "A plan written by two, in the patient's words, for moments of suicidal crisis. Its six steps, and what Orekio does with it: make it available, without recording anything."
+description: "A plan written by two, in the patient's words, for moments of suicidal crisis. Its six steps, and what Pamoio does with it: make it available, without recording anything."
 date: "2026-09-08"
 updated: "2026-09-16"
-author: "The Orekio team"
+author: "The Pamoio team"
 tags: ["safety plan", "suicide prevention", "crisis"]
 draft: false
 cover: "/blog/plan-de-securite-comment-le-construire.png"
@@ -19,7 +19,7 @@ The method is the Safety Planning Intervention of Stanley and Brown (2012). It w
 
 ## Its six steps
 
-In Orekio, the six steps carry the titles the patient reads on their screen (the wording is Orekio's; Stanley and Brown's original form is protected, the method is not):
+In Pamoio, the six steps carry the titles the patient reads on their screen (the wording is Pamoio's; Stanley and Brown's original form is protected, the method is not):
 
 1. **Warning signs**: how I feel when a crisis is approaching.
 2. **Internal calming strategies**: what I can do on my own to calm down, without contacting anyone.
@@ -30,23 +30,23 @@ In Orekio, the six steps carry the titles the patient reads on their screen (the
 
 Each line is written with the patient, in their words, with their real contacts. For step 6, the app never names, lists or suggests a means: the patient writes what they are keeping at a distance, the way and the deadline, in a full sentence, and these measures are presented as temporary.
 
-## What Orekio does with it, and what belongs to you
+## What Pamoio does with it, and what belongs to you
 
-In Orekio, the plan is a module you open and build with the patient in consultation. You can both write, edit and complete it; each line carries its author and its date, and you see what has changed since your last shared review. Afterwards, the patient has it permanently on their phone, pinned at the top of their home screen, outside the list of other tools, readable without a network. A single large card, "I feel bad", opens the pathway: someone who feels bad should not have to choose.
+In Pamoio, the plan is a module you open and build with the patient in consultation. You can both write, edit and complete it; each line carries its author and its date, and you see what has changed since your last shared review. Afterwards, the patient has it permanently on their phone, pinned at the top of their home screen, outside the list of other tools, readable without a network. A single large card, "I feel bad", opens the pathway: someone who feels bad should not have to choose.
 
 The contacts of steps 4 and 5 can be reached with one gesture, without the number appearing on screen. The 3114, France's national suicide prevention number, free and open 24 hours a day, is recalled under each list of contacts, and an emergency sheet, reachable without going through the pathway, brings together the 3114, the 15 (112 in Europe) and the 114 by text message for people who are deaf or hard of hearing.
 
 When the patient opens their plan, nothing is recorded: neither the moment, nor the duration, nor what they read. No one is informed, not even you. This is deliberate: an opening counter would be a risk indicator, and a month at zero would falsely reassure. The pathway never asks the patient to assess their state.
 
-Alongside the six steps, the patient has two spaces that are never passed on to you: their reasons to hold on, photos each accompanied by a sentence, and an anchor sentence shown at the end of the pathway. You know they exist, never what they contain. It is the only Orekio module where part of what the patient writes is, by design, invisible to you.
+Alongside the six steps, the patient has two spaces that are never passed on to you: their reasons to hold on, photos each accompanied by a sentence, and an anchor sentence shown at the end of the pathway. You know they exist, never what they contain. It is the only Pamoio module where part of what the patient writes is, by design, invisible to you.
 
 Another particularity deserves to be said: the plan is the only module that is not subject to the patient's sharing consent, because it is built by two and hiding it would take away from you what you wrote yourself. The patient is told so where they write.
 
-Orekio makes the plan available, and nothing more. Consistent with its status as a digital logbook, not a medical device (see [About](/en/about)): risk assessment and care remain yours.
+Pamoio makes the plan available, and nothing more. Consistent with its status as a digital logbook, not a medical device (see [About](/en/about)): risk assessment and care remain yours.
 
 ## In practice
 
-The plan benefits from being reviewed: after a crisis, after a change in circumstances, or simply at regular intervals, and Orekio lets you date that review. A version using the informal "tu", with more concrete titles, exists for adolescents; it is you who switch it on. The [Grounding, Breathing and Distress tolerance](/en/features) modules are often opened alongside, as a toolkit for step 2. A safety plan supports care, without replacing it.
+The plan benefits from being reviewed: after a crisis, after a change in circumstances, or simply at regular intervals, and Pamoio lets you date that review. A version using the informal "tu", with more concrete titles, exists for adolescents; it is you who switch it on. The [Grounding, Breathing and Distress tolerance](/en/features) modules are often opened alongside, as a toolkit for step 2. A safety plan supports care, without replacing it.
 
 ## Sources
 

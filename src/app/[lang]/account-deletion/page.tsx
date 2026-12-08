@@ -8,7 +8,7 @@ import { pageMetadata } from "@/seo";
 // Public account-deletion page. Google Play's Data Safety declaration requires a
 // public URL (reachable without signing in) describing how a user deletes their
 // account and what happens to their data. The deletion itself happens in the
-// Orekio mobile app or by email; this page only documents it.
+// Pamoio mobile app or by email; this page only documents it.
 //
 // The slug is English for both locales (the URL is submitted to Google Play),
 // unlike the other routes whose slugs are French by design.

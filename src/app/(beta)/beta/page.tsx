@@ -7,12 +7,12 @@ import { BrowserFrame } from "@/components/product-frames";
 import { FloatingFeedback } from "./floating-feedback";
 
 // Parcours de test des beta testeurs, version web de l'infographie
-// « Découvrez Orekio en 3 étapes ». Hors sitemap et noindex : la page
+// « Découvrez Pamoio en 3 étapes ». Hors sitemap et noindex : la page
 // n'a de sens que pour qui a reçu le lien.
 export const metadata: Metadata = {
-  title: "Parcours de test - Orekio",
+  title: "Parcours de test - Pamoio",
   description:
-    "Découvrez Orekio en 3 étapes : le site vitrine, l'outil du professionnel, puis l'application de vos patients.",
+    "Découvrez Pamoio en 3 étapes : le site vitrine, l'outil du professionnel, puis l'application de vos patients.",
   alternates: { canonical: "/beta" },
   robots: { index: false, follow: false },
 };
@@ -79,12 +79,12 @@ export default async function BetaPage() {
               className="flex items-center gap-2.5"
             >
               <Image
-                src={`${basePath}/brand/orekio-symbole-nav.svg`}
+                src={`${basePath}/brand/pamoio-symbole-nav.svg`}
                 alt=""
                 width={30}
                 height={30}
               />
-              <span className="text-[19px]">Orekio</span>
+              <span className="text-[19px]">Pamoio</span>
             </a>
             <span className="rounded-full border border-white/15 px-3 py-1 text-[13px] text-on-ink/75">
               Parcours de test
@@ -92,7 +92,7 @@ export default async function BetaPage() {
           </div>
 
           <h1 className="mt-16 text-[44px] leading-[1.02] font-medium tracking-[-0.03em] text-balance sm:mt-24 md:text-[min(6.4vw,72px)] md:whitespace-nowrap">
-            Découvrez Orekio en&nbsp;3&nbsp;étapes
+            Découvrez Pamoio en&nbsp;3&nbsp;étapes
           </h1>
           <p className="mt-6 max-w-2xl text-[18px] leading-relaxed font-light text-on-ink/75 sm:text-[20px]">
             Le site vitrine, l’outil du professionnel, puis l’application de
@@ -131,15 +131,15 @@ export default async function BetaPage() {
           <Step
             n={1}
             id="site"
-            where="Sur orekio.fr"
+            where="Sur pamoio.com"
             title="Le site vitrine"
           >
             <p>
-              Parcourez-le librement, comme si vous découvriez Orekio.
+              Parcourez-le librement, comme si vous découvriez Pamoio.
             </p>
             <div className="mt-6">
               <ButtonLink href="/fr" variant="outline">
-                Ouvrir orekio.fr
+                Ouvrir pamoio.com
               </ButtonLink>
             </div>
           </Step>
@@ -207,7 +207,7 @@ export default async function BetaPage() {
                 </SubStep>
                 <SubStep n={2} title="Installer">
                   <InlineLink href={ANDROID_STORE}>
-                    Installer Orekio depuis le Play Store
+                    Installer Pamoio depuis le Play Store
                   </InlineLink>
                 </SubStep>
               </Platform>
@@ -215,7 +215,7 @@ export default async function BetaPage() {
               <Platform name="iPhone" icon={<AppleIcon />} qr={iphoneQr}>
                 <SubStep n={1} title="Installer">
                   <InlineLink href={IOS_STORE}>
-                    Installer Orekio depuis l’App Store
+                    Installer Pamoio depuis l’App Store
                   </InlineLink>
                 </SubStep>
               </Platform>
@@ -247,7 +247,7 @@ export default async function BetaPage() {
             className="pointer-events-none absolute -right-16 -bottom-24 size-[22rem] opacity-[0.12] sm:-right-8 sm:-bottom-20"
           >
             <Image
-              src={`${basePath}/brand/orekio-symbole-mono-blanc.svg`}
+              src={`${basePath}/brand/pamoio-symbole-mono-blanc.svg`}
               alt=""
               fill
             />
@@ -282,7 +282,7 @@ export default async function BetaPage() {
             rel="noopener"
             className="font-normal text-primary hover:underline"
           >
-            orekio.fr
+            pamoio.com
           </a>
         </footer>
       </main>

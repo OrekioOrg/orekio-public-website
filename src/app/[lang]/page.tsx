@@ -179,7 +179,7 @@ export default async function Home({
                 className="grid gap-2 border-b border-outline py-6 md:grid-cols-12 md:items-baseline md:gap-8"
               >
                 <h3 className="flex items-center gap-3 text-[20px] font-medium text-on-surface-strong md:col-span-3">
-                  {/* Le symbole Orekio en puce : deux demi-disques. */}
+                  {/* Le symbole Pamoio en puce : deux demi-disques. */}
                   <span
                     aria-hidden="true"
                     className="inline-flex h-3.5 w-3.5 shrink-0 overflow-hidden rounded-full"

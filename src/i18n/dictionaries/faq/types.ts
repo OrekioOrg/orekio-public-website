@@ -1,6 +1,6 @@
 // Le contenu de la page FAQ. Chaque réponse reprend un fait déjà publié sur le site
 // (tarifs, CGU, confidentialité) ou le guide d'aide de l'application
-// (OrekioOrg/Orekio, apps/api/src/modules/assistant/guide). Un fait qui change là
+// (OrekioOrg/Pamoio, apps/api/src/modules/assistant/guide). Un fait qui change là
 // se change ici aussi.
 
 import type { Segment } from "../../segment";
