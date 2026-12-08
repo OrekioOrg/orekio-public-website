@@ -724,7 +724,7 @@ export const fr = {
             "Pour les données des patients (identité, saisies, notes du praticien, carnet de consultation), le praticien est responsable de traitement : il décide d'ouvrir un suivi et quels outils confier. Orekio agit comme son sous-traitant, au sens de l'article 28 du RGPD : il traite ces données pour son compte et sur ses instructions.",
           ],
           [
-            "Pour le compte et l'abonnement du praticien, les demandes adressées à l'équipe et le site orekio.fr, Orekio est responsable de traitement.",
+            "Pour le compte et l'abonnement du praticien, les demandes adressées à l'équipe et le site pamoio.com, Orekio est responsable de traitement.",
           ],
           [
             "Pour toute question, contactez : ",
@@ -835,7 +835,7 @@ export const fr = {
               heading: "Mesure d'audience du site",
               lines: [
                 [
-                  `Le site orekio.fr mesure sa fréquentation et les clics sur ses boutons d'inscription et de démonstration avec ${ANALYTICS.provider}, sans cookie. ${ANALYTICS.hosting.fr} Cette mesure ne concerne que le site, jamais l'application ni les données des patients.`,
+                  `Le site pamoio.com mesure sa fréquentation et les clics sur ses boutons d'inscription et de démonstration avec ${ANALYTICS.provider}, sans cookie. ${ANALYTICS.hosting.fr} Cette mesure ne concerne que le site, jamais l'application ni les données des patients.`,
                 ],
               ] as Segment[][],
             },

@@ -1,11 +1,11 @@
 import { locales, defaultLocale, type Locale } from "@/i18n/config";
 
 // Canonical origin. The site is served at the root of the custom domain
-// orekio.fr (see next.config.ts / src/base-path.ts). Someone else owns
-// orekio.com, so every SEO signal (canonical, hreflang, sitemap, OG url,
+// pamoio.com (see next.config.ts / src/base-path.ts). orekio.fr 301-redirects
+// here, path kept, so every SEO signal (canonical, hreflang, sitemap, OG url,
 // structured data) must point unambiguously here to consolidate authority.
 // orekio.app should 301-redirect to this origin at the DNS/host level.
-export const SITE_URL = "https://orekio.fr";
+export const SITE_URL = "https://pamoio.com";
 
 export const SITE_NAME = "Orekio";
 

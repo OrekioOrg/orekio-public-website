@@ -714,7 +714,7 @@ export const en: Dictionary = {
             "For patient data (identity, entries, practitioner notes, consultation notebook), the practitioner is the data controller: they decide to open a follow-up and which tools to provide. Orekio acts as their processor, within the meaning of Article 28 of the GDPR: it processes this data on their behalf and on their instructions.",
           ],
           [
-            "For the practitioner's account and subscription, requests sent to the team and the orekio.fr website, Orekio is the data controller.",
+            "For the practitioner's account and subscription, requests sent to the team and the pamoio.com website, Orekio is the data controller.",
           ],
           [
             "For any question, contact: ",
@@ -825,7 +825,7 @@ export const en: Dictionary = {
               heading: "Website audience measurement",
               lines: [
                 [
-                  `The orekio.fr website measures its traffic and the clicks on its sign-up and demo buttons with ${ANALYTICS.provider}, without cookies. ${ANALYTICS.hosting.en} This measurement covers the website only, never the application or patient data.`,
+                  `The pamoio.com website measures its traffic and the clicks on its sign-up and demo buttons with ${ANALYTICS.provider}, without cookies. ${ANALYTICS.hosting.en} This measurement covers the website only, never the application or patient data.`,
                 ],
               ] as Segment[][],
             },

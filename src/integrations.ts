@@ -23,7 +23,7 @@ export const ANALYTICS: {
     src: "https://cloud.umami.is/script.js",
     "data-website-id": "336b77db-4764-404a-a54e-2ba4f75d5ab9",
     // Le site publié seul : ni les postes de développement, ni les copies.
-    "data-domains": "orekio.fr,www.orekio.fr",
+    "data-domains": "pamoio.com,www.pamoio.com",
   },
 };
 
