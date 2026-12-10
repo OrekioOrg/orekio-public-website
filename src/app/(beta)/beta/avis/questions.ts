@@ -130,7 +130,7 @@ export const sections: Section[] = [
         type: "text",
         long: true,
         label:
-          "Avec vos propres mots et sans relire le site : qu'est-ce qu'Pamoio, à quoi sert-il et à qui s'adresse-t-il ?",
+          "Avec vos propres mots et sans relire le site : qu'est-ce que Pamoio, à quoi sert-il et à qui s'adresse-t-il ?",
         help: "Une ou deux phrases suffisent.",
         required: true,
       },

@@ -24,9 +24,9 @@ export const fr = {
   assistantPage: assistantFr,
   faqPage: faqFr,
   meta: {
-    title: "Pamoio, l'accompagnement thérapeutique entre les rendez-vous",
+    title: "Pamoio, le suivi thérapeutique entre les consultations",
     description:
-      "Votre armoire thérapeutique numérique, entre les consultations : agenda du sommeil, PHQ-9, plan de sécurité, et une bibliothèque d'outils à choisir pour chaque patient. Un carnet de bord numérique : Pamoio affiche, le praticien interprète.",
+      "Outil de suivi thérapeutique pour psychologues et psychiatres : ouvrez à chaque patient l'agenda du sommeil, le PHQ-9, le plan de sécurité ou les colonnes de Beck. Il s'en sert chez lui, vous retrouvez ses saisies en consultation.",
   },
 
   nav: {
@@ -52,7 +52,7 @@ export const fr = {
   },
 
   home: {
-    title: "Votre accompagnement en santé mentale entre les consultations.",
+    title: "Le suivi thérapeutique continue entre les consultations.",
     lead: "Ouvrez à votre patient les outils adaptés à sa situation. Il s'en sert chez lui, et vous en reparlez ensemble en consultation.",
     ctaSubscribe: "Essayer gratuitement",
     ctaDemo: "Demander une démo",
@@ -72,7 +72,7 @@ export const fr = {
       eyebrow: "Comment ça marche",
       title: "Trois temps, d'une consultation à l'autre.",
       description:
-        "Pour les psychologues, psychiatres, infirmiers en pratique avancée, infirmiers et médecins généralistes. Pamoio n'est pas une application d'autosoins : c'est un outil partagé, avec un seul abonnement, le vôtre.",
+        "Pour les psychologues, psychiatres, infirmiers en pratique avancée, infirmiers et médecins généralistes. Pamoio n'est pas une application d'autosoins : c'est un outil de suivi thérapeutique partagé, avec un seul abonnement, le vôtre.",
       videoTitle: "Pamoio en une minute",
       videoDescription:
         "Les outils que vous choisissez, ce que votre patient en fait entre deux consultations, et ce que vous retrouvez pour en reparler ensemble.",
@@ -122,7 +122,7 @@ export const fr = {
       },
     ],
     manifesto: {
-      eyebrow: "Ce qu'Pamoio ne fera jamais",
+      eyebrow: "Ce que Pamoio ne fera jamais",
       text: "Les données sont affichées telles quelles. Leur interprétation, comme toute décision clinique, relève du praticien.",
     },
     trust: {
@@ -161,9 +161,9 @@ export const fr = {
   },
 
   features: {
-    pageTitle: "Fonctionnalités",
+    pageTitle: "Fonctionnalités : les outils de suivi thérapeutique",
     metaDescription:
-      "Une bibliothèque d'outils à choisir selon le diagnostic : agenda du sommeil, PHQ-9, plan de sécurité, nommer ce que je ressens, colonnes de Beck, et plus.",
+      "Les outils de suivi thérapeutique à confier à votre patient selon le diagnostic : agenda du sommeil, suivi quotidien, PHQ-9, plan de sécurité, colonnes de Beck, activation comportementale.",
     eyebrow: "Fonctionnalités",
     heading: "Ce que vous pouvez confier à votre patient.",
     description:
@@ -623,7 +623,7 @@ export const fr = {
     eyebrow: "Contact",
     heading: "Une question, ou envie d'une démonstration ?",
     description: [
-      "Écrivez-nous en une ligne : votre métier, et ce que vous attendez d'Pamoio. Nous répondons personnellement. Pour commencer tout de suite, le compte se crée sur ",
+      "Écrivez-nous en une ligne : votre métier, et ce que vous attendez de Pamoio. Nous répondons personnellement. Pour commencer tout de suite, le compte se crée sur ",
       { href: "https://orekio.app", text: "orekio.app", external: true },
       ". Beaucoup de réponses sont déjà dans la ",
       { href: "/fr/faq", text: "FAQ" },
@@ -642,11 +642,11 @@ export const fr = {
   blog: {
     pageTitle: "Blog",
     metaDescription:
-      "Le blog d'Pamoio : des outils expliqués aux praticiens, ce qu'en dit la littérature et ce qu'Pamoio en fait.",
+      "Le blog de Pamoio : des outils expliqués aux praticiens, ce qu'en dit la littérature et ce que Pamoio en fait.",
     eyebrow: "Blog",
     heading: "Des outils, expliqués aux praticiens qui les confient.",
     intro:
-      "Chaque article décrit un outil, ce qu'en dit la littérature, et ce qu'Pamoio en fait. Avec les sources.",
+      "Chaque article décrit un outil, ce qu'en dit la littérature, et ce que Pamoio en fait. Avec les sources.",
     empty: "Les premiers articles arrivent bientôt.",
     readMore: "Lire l’article →",
     by: "Par",
@@ -817,10 +817,10 @@ export const fr = {
         heading: "Assistant IA du praticien",
         lines: [
           [
-            "Dans l'application web, le praticien peut poser des questions à un assistant IA sur l'utilisation d'Pamoio. L'assistant s'appuie sur un modèle d'Anthropic, qui agit comme sous-traitant. Il est réservé aux praticiens : l'application du patient n'en comporte pas.",
+            "Dans l'application web, le praticien peut poser des questions à un assistant IA sur l'utilisation de Pamoio. L'assistant s'appuie sur un modèle d'Anthropic, qui agit comme sous-traitant. Il est réservé aux praticiens : l'application du patient n'en comporte pas.",
           ],
           [
-            "Pamoio n'envoie de lui-même à l'IA aucune donnée des patients : ni nom, ni saisies, ni scores, ni notes. Quand le praticien demande une information sur un patient, c'est Pamoio qui la lit et l'affiche ; elle ne part jamais vers le modèle. Le modèle reçoit le guide d'utilisation, le catalogue des modules et des champs, le nom de l'écran ouvert, le module affiché, le fait qu'une fiche est ouverte (sans dire laquelle), la date du jour, et les questions de la conversation. Un second modèle d'Anthropic contrôle la question et toute réponse libre avant l'affichage. Les noms des patients et des invités qu'Pamoio reconnaît, et toute adresse e-mail, sont retirés des questions avant l'envoi. Le reste part tel qu'il est écrit : une situation clinique décrite en toutes lettres, ou un nom seul écrit en minuscules, mal orthographié ou absent de la liste, n'est pas reconnu. Il est demandé au praticien de ne pas écrire de données de patient dans ses questions, hormis le nom complet ou l'alias pour préparer un geste.",
+            "Pamoio n'envoie de lui-même à l'IA aucune donnée des patients : ni nom, ni saisies, ni scores, ni notes. Quand le praticien demande une information sur un patient, c'est Pamoio qui la lit et l'affiche ; elle ne part jamais vers le modèle. Le modèle reçoit le guide d'utilisation, le catalogue des modules et des champs, le nom de l'écran ouvert, le module affiché, le fait qu'une fiche est ouverte (sans dire laquelle), la date du jour, et les questions de la conversation. Un second modèle d'Anthropic contrôle la question et toute réponse libre avant l'affichage. Les noms des patients et des invités que Pamoio reconnaît, et toute adresse e-mail, sont retirés des questions avant l'envoi. Le reste part tel qu'il est écrit : une situation clinique décrite en toutes lettres, ou un nom seul écrit en minuscules, mal orthographié ou absent de la liste, n'est pas reconnu. Il est demandé au praticien de ne pas écrire de données de patient dans ses questions, hormis le nom complet ou l'alias pour préparer un geste.",
           ],
           [
             "Anthropic est situé aux États-Unis. Le transfert est encadré par les clauses contractuelles types de la Commission européenne, intégrées à son contrat de sous-traitance. Anthropic a confirmé appliquer à Pamoio la conservation zéro : les requêtes et les réponses ne sont pas conservées une fois la réponse rendue, et ne servent pas à entraîner ses modèles. Anthropic prévoit deux exceptions : une obligation légale, et la lutte contre les abus, pour laquelle un contenu signalé peut être gardé jusqu'à deux ans et le résultat de ses contrôles de sécurité est conservé.",
@@ -943,7 +943,7 @@ export const fr = {
             "Pamoio met en œuvre des moyens raisonnables pour que le service reste disponible et sûr, sans garantir une disponibilité continue : une maintenance ou une panne peut l'interrompre. Sur le téléphone, le patient peut continuer à saisir hors connexion.",
           ],
           [
-            "Pamoio répond de ses manquements dans les conditions du droit commun. Envers le praticien, sa responsabilité se limite aux dommages directs et prévisibles. Rien dans ces CGU n'exclut la responsabilité d'Pamoio en cas de faute lourde ou intentionnelle, ni dans les cas où la loi interdit de la limiter. Aucune partie ne répond d'un manquement dû à un cas de force majeure (article 1218 du Code civil).",
+            "Pamoio répond de ses manquements dans les conditions du droit commun. Envers le praticien, sa responsabilité se limite aux dommages directs et prévisibles. Rien dans ces CGU n'exclut la responsabilité de Pamoio en cas de faute lourde ou intentionnelle, ni dans les cas où la loi interdit de la limiter. Aucune partie ne répond d'un manquement dû à un cas de force majeure (article 1218 du Code civil).",
           ],
         ] as Segment[][],
       },
@@ -960,7 +960,7 @@ export const fr = {
             "Aucune action préparée par l'assistant n'est enregistrée sans que le praticien clique sur « Confirmer ». Le praticien reste responsable des actions qu'il confirme.",
           ],
           [
-            "Le praticien s'engage à ne décrire dans l'assistant aucune situation clinique ni aucune donnée de santé. Pour préparer un geste, il peut désigner un patient par son nom complet ou son alias, qu'Pamoio retire de la question.",
+            "Le praticien s'engage à ne décrire dans l'assistant aucune situation clinique ni aucune donnée de santé. Pour préparer un geste, il peut désigner un patient par son nom complet ou son alias, que Pamoio retire de la question.",
           ],
           [
             "Le nombre de questions est limité. L'assistant peut être suspendu à tout moment.",

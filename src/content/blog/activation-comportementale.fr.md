@@ -32,7 +32,7 @@ Pour vous, c'est une matière concrète pour la consultation : ce qui a été fa
 
 Évaluée dans plus de cent essais, l'activation comportementale fait aussi bien que les autres psychothérapies de la dépression de l'adulte (Cuijpers et coll., 2026), TCC comprise (Uphoff et coll., 2020). Sa force tient à sa simplicité : dans l'essai COBRA, des intervenants sans formation à la psychothérapie l'ont délivrée avec des résultats équivalents à ceux d'une TCC menée par des professionnels (Richards et coll., 2016). Le NICE la recommande en première intention et, pour une dépression moins sévère, sous forme d'auto-support guidé : le patient avance entre les rendez-vous, le praticien l'encourage et fait le point avec lui.
 
-## Ce qu'Pamoio en fait, et ce qui vous appartient
+## Ce que Pamoio en fait, et ce qui vous appartient
 
 Dans Pamoio, l'activation comportementale est un module que vous ouvrez quand vous le jugez utile ; le patient le retrouve sous le nom « Mes activités ». En consultation, vous construisez avec lui, domaine par domaine, ce qui compte et les activités qui s'y rattachent, chacune rangée Facile, Moyen ou Difficile. Vous pouvez aussi lui proposer des idées générales pour compléter.
 

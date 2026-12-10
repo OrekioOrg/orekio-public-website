@@ -104,7 +104,7 @@ const REFUSAL: DemoAnswer = {
 export const assistantFr: AssistantPageCopy = {
   pageTitle: "Assistant IA",
   metaDescription:
-    "L'assistant IA d'Pamoio explique l'app, guide pas à pas, retrouve une information et prépare un geste que vous confirmez. Il affiche, il ne conclut jamais, et Pamoio n'envoie de lui-même au modèle aucune donnée de vos patients.",
+    "L'assistant IA de Pamoio explique l'app, guide pas à pas, retrouve une information et prépare un geste que vous confirmez. Il affiche, il ne conclut jamais, et Pamoio n'envoie de lui-même au modèle aucune donnée de vos patients.",
   eyebrow: "Assistant IA du praticien",
   headingLine1: "Posez la question.",
   headingLine2: "Pamoio vous montre.",
@@ -120,7 +120,7 @@ export const assistantFr: AssistantPageCopy = {
   demo: {
     ariaLabel: "Démonstration de l'assistant",
     windowTitle: "Assistant IA",
-    notice: "Vous échangez avec une IA. Ses réponses portent sur l'utilisation d'Pamoio.",
+    notice: "Vous échangez avec une IA. Ses réponses portent sur l'utilisation de Pamoio.",
     placeholder: "Posez votre question sur Pamoio",
     waiting: "Réponse en cours",
     patientChip: "Camille M.",

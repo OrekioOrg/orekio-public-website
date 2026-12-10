@@ -32,7 +32,7 @@ export const faqFr: FaqCopy = {
       questions: [
         {
           id: "what-is-pamoio",
-          question: "Qu'est-ce qu'Pamoio ?",
+          question: "Qu'est-ce que Pamoio ?",
           answer: [
             ["Pamoio est un carnet de bord numérique pour le suivi en santé mentale, entre les consultations. Il réunit un espace web pour vous et une application mobile pour votre patient."],
             ["Vous lui ouvrez des outils, il s'en sert chez lui, et vous en reparlez ensemble au rendez-vous suivant."],

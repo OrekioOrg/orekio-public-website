@@ -1,6 +1,6 @@
 ---
 title: "L'agenda du sommeil : à quoi il sert entre deux rendez-vous"
-description: "Ce qu'un agenda du sommeil tenu chaque matin apporte à la consultation, comment l'introduire avec un patient, et ce qu'Pamoio en fait : afficher, sans conclure."
+description: "Ce qu'un agenda du sommeil tenu chaque matin apporte à la consultation, comment l'introduire avec un patient, et ce que Pamoio en fait : afficher, sans conclure."
 date: "2026-09-08"
 updated: "2026-09-16"
 author: "L’équipe Pamoio"
@@ -29,7 +29,7 @@ Rempli après coup, en salle d'attente, l'agenda perd l'essentiel de sa valeur :
 
 Tenir l'agenda déplace souvent l'attention du ressenti diffus (« j'ai mal dormi ») vers une observation plus fine (« je me suis réveillé une fois, vers 4 h, et je me suis rendormi »).
 
-## Ce qu'Pamoio en fait, et ce qui vous appartient
+## Ce que Pamoio en fait, et ce qui vous appartient
 
 Dans Pamoio, l'agenda du sommeil est un module que vous ouvrez quand vous le jugez utile. Le patient le remplit chaque matin depuis son téléphone, même sans réseau, avec un rappel à heure fixe si vous l'avez posé, qu'il peut décaler. Au rendez-vous suivant, vous retrouvez l'historique complet.
 
