@@ -45,7 +45,7 @@ export default async function AProposPage({
           {dict.heading}
         </h1>
 
-        {/* L'origine, ce qu'Pamoio fait, qui est derriere, l'encadre, les donnees. */}
+        {/* L'origine, ce que Pamoio fait, qui est derriere, l'encadre, les donnees. */}
         <div className="mt-8 space-y-6 text-[16px] leading-relaxed text-on-surface">
           <p>{dict.paragraph1}</p>
           <p>{dict.paragraph2}</p>

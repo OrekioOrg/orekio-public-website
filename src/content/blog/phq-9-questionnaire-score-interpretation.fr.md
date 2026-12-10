@@ -1,6 +1,6 @@
 ---
 title: "Le PHQ-9 : questionnaire, score et lecture clinique"
-description: "Ce qu'est le PHQ-9, comment il se cote, ce que ses seuils indiquent, et ce qu'Pamoio en fait : afficher, sans conclure."
+description: "Ce qu'est le PHQ-9, comment il se cote, ce que ses seuils indiquent, et ce que Pamoio en fait : afficher, sans conclure."
 date: "2026-09-08"
 updated: "2026-09-16"
 author: "L’équipe Pamoio"
@@ -28,7 +28,7 @@ Les paliers de l'étude de validation (Kroenke, Spitzer et Williams, 2001) sont 
 
 Ces chiffres restent un repère : le diagnostic demeure un acte clinique, posé en entretien. Le PHQ-9 complète cet entretien, qui garde le dernier mot. Toute réponse autre que 0 à l'item 9, qui porte sur les idées de mort ou d'auto-agression, appelle une évaluation directe du risque suicidaire en entretien.
 
-## Ce qu'Pamoio en fait, et ce qui vous appartient
+## Ce que Pamoio en fait, et ce qui vous appartient
 
 Dans Pamoio, le PHQ-9 est un module que vous ouvrez quand vous le jugez utile. Le patient le remplit depuis son téléphone, dans la traduction française pour la France reproduite au mot près. Au rendez-vous suivant, vous retrouvez le score total, le détail item par item, et les passations précédentes les unes sous les autres.
 
