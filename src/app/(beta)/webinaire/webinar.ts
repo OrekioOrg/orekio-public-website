@@ -13,3 +13,16 @@ export const WEBINAR = {
   endDate: "2027-01-11T19:45:00+01:00",
   ics: "/webinaire/pamoio-webinaire-11-janvier-2027.ics",
 } as const;
+
+/** Lien « ajouter à Google Agenda » (horaires en UTC). */
+export const GOOGLE_CALENDAR_URL =
+  "https://calendar.google.com/calendar/render?" +
+  new URLSearchParams({
+    action: "TEMPLATE",
+    text: `Webinaire Pamoio : ${WEBINAR.title}`,
+    dates: "20270111T180000Z/20270111T184500Z",
+    ctz: "Europe/Paris",
+    details:
+      "Webinaire gratuit de 45 minutes pour les psychologues et psychiatres. Le lien de connexion vous est envoyé par e-mail. Informations : https://pamoio.com/webinaire",
+    location: "En ligne",
+  }).toString();

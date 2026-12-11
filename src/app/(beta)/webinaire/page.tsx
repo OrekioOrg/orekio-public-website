@@ -4,7 +4,7 @@ import Link from "next/link";
 import { basePath } from "@/base-path";
 import { JsonLd } from "@/components/json-ld";
 import { SITE_URL } from "@/site";
-import { WEBINAR } from "./webinar";
+import { GOOGLE_CALENDAR_URL, WEBINAR } from "./webinar";
 import { WebinarForm } from "./webinar-form";
 
 // Page d'annonce et d'inscription du webinaire, à l'adresse courte
@@ -129,11 +129,19 @@ export default function WebinarPage() {
               Je m’inscris
             </a>
             <a
+              href={GOOGLE_CALENDAR_URL}
+              target="_blank"
+              rel="noopener"
+              className="inline-flex h-12 items-center rounded-full border border-white/25 px-7 text-[16px] text-on-ink transition-colors hover:bg-white/10"
+            >
+              Ajouter à Google Agenda
+            </a>
+            <a
               href={`${basePath}${WEBINAR.ics}`}
               download
               className="inline-flex h-12 items-center rounded-full border border-white/25 px-7 text-[16px] text-on-ink transition-colors hover:bg-white/10"
             >
-              Ajouter à mon agenda
+              Autre agenda (Apple, Outlook)
             </a>
           </div>
         </div>
