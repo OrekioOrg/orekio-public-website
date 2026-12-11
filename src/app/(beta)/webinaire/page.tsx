@@ -32,10 +32,6 @@ const PROGRAM = [
     text: "Exercices non faits, ressenti oublié, moments difficiles non signalés : ce qui échappe au suivi, à partir d’un cas concret.",
   },
   {
-    title: "Trois méthodes qui marchent, avec ou sans outil",
-    text: "Le carnet de bord, les échelles courtes, les consignes écrites. Des pratiques utiles dès la semaine suivante.",
-  },
-  {
     title: "Démonstration de Pamoio en direct",
     text: "Vous ouvrez un outil à votre patient, il le remplit sur son téléphone, vous retrouvez l’essentiel avant de le revoir. Sur des données fictives.",
   },
