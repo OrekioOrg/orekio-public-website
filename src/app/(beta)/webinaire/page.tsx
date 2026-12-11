@@ -146,10 +146,6 @@ export default function WebinarPage() {
             />
           </div>
           </div>
-          <div className="mt-6 flex flex-wrap gap-x-8 gap-y-1 text-[15px] text-on-surface-variant">
-            <span>Sur ordinateur : l’outil du praticien</span>
-            <span>Sur téléphone : l’application du patient</span>
-          </div>
         </section>
 
         <section aria-labelledby="programme">
