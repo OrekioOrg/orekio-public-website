@@ -1,0 +1,227 @@
+import type { Metadata } from "next";
+import Image from "next/image";
+import Link from "next/link";
+import { basePath } from "@/base-path";
+import { JsonLd } from "@/components/json-ld";
+import { SITE_URL } from "@/site";
+import { WEBINAR } from "./webinar";
+import { WebinarForm } from "./webinar-form";
+
+// Page d'annonce et d'inscription du webinaire, à l'adresse courte
+// pamoio.com/webinaire, faite pour être partagée (LinkedIn, e-mails).
+// Elle partage la mise en page sans en-tête de /beta. En français seulement.
+export const metadata: Metadata = {
+  title: `Webinaire Pamoio : ${WEBINAR.title.toLowerCase()}`,
+  description: `Webinaire gratuit pour les psychologues et psychiatres, ${WEBINAR.label}. 45 minutes pour outiller le suivi de vos patients entre les séances, avec une démonstration de Pamoio.`,
+  alternates: { canonical: "/webinaire" },
+  openGraph: {
+    type: "website",
+    url: "/webinaire",
+    siteName: "Pamoio",
+    locale: "fr_FR",
+    title: `Webinaire Pamoio, ${WEBINAR.shortDate} à 19h`,
+    description: `${WEBINAR.title}. ${WEBINAR.subtitle} Gratuit, en ligne, 45 minutes.`,
+    images: [{ url: "/og.png", width: 1200, height: 630 }],
+  },
+  twitter: { card: "summary_large_image" },
+};
+
+const PROGRAM = [
+  {
+    title: "Ce qui se perd entre deux consultations",
+    text: "Exercices non faits, ressenti oublié, moments difficiles non signalés : ce qui échappe au suivi, à partir d’un cas concret.",
+  },
+  {
+    title: "Trois méthodes qui marchent, avec ou sans outil",
+    text: "Le carnet de bord, les échelles courtes, les consignes écrites. Des pratiques utiles dès la semaine suivante.",
+  },
+  {
+    title: "Démonstration de Pamoio en direct",
+    text: "Vous ouvrez un outil à votre patient, il le remplit sur son téléphone, vous retrouvez l’essentiel avant de le revoir. Sur des données fictives.",
+  },
+  {
+    title: "Vos questions",
+    text: "Confidentialité, hébergement des données, tarifs : posez vos questions dans le chat, ou dès maintenant en vous inscrivant.",
+  },
+];
+
+const PRACTICAL = [
+  {
+    title: "En ligne et gratuit",
+    text: "Le lien de connexion vous est envoyé par e-mail après votre inscription, puis rappelé la veille.",
+  },
+  {
+    title: "Replay pour tous les inscrits",
+    text: "La session est enregistrée. Vous recevez le replay même si vous ne pouvez pas venir en direct.",
+  },
+  {
+    title: "Aucune donnée patient",
+    text: "La démonstration se fait sur un compte fictif. Merci de ne partager dans le chat aucune information permettant d’identifier un patient.",
+  },
+];
+
+const eventSchema = {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  name: `Webinaire Pamoio : ${WEBINAR.title}`,
+  description: WEBINAR.subtitle,
+  startDate: WEBINAR.startDate,
+  endDate: WEBINAR.endDate,
+  eventAttendanceMode: "https://schema.org/OnlineEventAttendanceMode",
+  eventStatus: "https://schema.org/EventScheduled",
+  inLanguage: "fr",
+  isAccessibleForFree: true,
+  location: { "@type": "VirtualLocation", url: `${SITE_URL}/webinaire` },
+  organizer: { "@type": "Organization", name: "Pamoio", url: SITE_URL },
+  offers: {
+    "@type": "Offer",
+    price: 0,
+    priceCurrency: "EUR",
+    availability: "https://schema.org/InStock",
+    url: `${SITE_URL}/webinaire`,
+  },
+};
+
+export default function WebinarPage() {
+  return (
+    <div className="bg-surface text-on-surface">
+      <JsonLd data={eventSchema} />
+
+      <header className="bg-ink text-on-ink">
+        <div className="mx-auto max-w-5xl px-4 pt-6 pb-14 sm:px-8 sm:pt-8 sm:pb-20">
+          <div className="flex items-center justify-between gap-4">
+            <Link href="/fr" className="flex items-center gap-2.5">
+              <Image
+                src={`${basePath}/brand/pamoio-symbole-nav.svg`}
+                alt=""
+                width={30}
+                height={30}
+              />
+              <span className="text-[19px]">Pamoio</span>
+            </Link>
+            <span className="rounded-full border border-white/15 px-3 py-1 text-[13px] text-on-ink/75">
+              Webinaire gratuit
+            </span>
+          </div>
+
+          <p className="mt-16 font-mono text-[12px] tracking-[0.1em] text-accent uppercase sm:mt-24">
+            Pour les psychologues et psychiatres
+          </p>
+          <h1 className="mt-4 max-w-3xl text-[40px] leading-[1.05] font-medium tracking-[-0.03em] text-balance sm:text-[60px]">
+            {WEBINAR.title}
+          </h1>
+          <p className="mt-6 max-w-2xl text-[18px] leading-relaxed font-light text-on-ink/75 sm:text-[20px]">
+            {WEBINAR.subtitle} 45 minutes de contenu concret, une
+            démonstration en direct et vos questions.
+          </p>
+
+          <dl className="mt-10 grid max-w-2xl gap-3 sm:grid-cols-3">
+            <Fact label="Date" value={WEBINAR.date} />
+            <Fact label="Heure de Paris" value={WEBINAR.time} />
+            <Fact label="Où" value="En ligne, gratuit" />
+          </dl>
+
+          <div className="mt-10 flex flex-wrap gap-3">
+            <a
+              href="#inscription"
+              className="inline-flex h-12 items-center rounded-full bg-on-ink px-7 text-[16px] font-medium text-ink transition-transform hover:-translate-y-0.5"
+            >
+              Je m’inscris
+            </a>
+            <a
+              href={`${basePath}${WEBINAR.ics}`}
+              download
+              className="inline-flex h-12 items-center rounded-full border border-white/25 px-7 text-[16px] text-on-ink transition-colors hover:bg-white/10"
+            >
+              Ajouter à mon agenda
+            </a>
+          </div>
+        </div>
+      </header>
+
+      <main className="mx-auto max-w-5xl px-4 py-16 sm:px-8 sm:py-24">
+        <section aria-labelledby="programme">
+          <h2
+            id="programme"
+            className="text-[30px] leading-tight font-medium tracking-[-0.02em] text-on-surface-strong sm:text-[40px]"
+          >
+            Au programme
+          </h2>
+          <ol className="mt-10 grid gap-x-10 gap-y-8 md:grid-cols-2">
+            {PROGRAM.map((item, i) => (
+              <li key={item.title} className="flex gap-5">
+                <span className="flex size-11 shrink-0 items-center justify-center rounded-full border border-primary/25 text-[18px] font-light text-primary">
+                  {i + 1}
+                </span>
+                <div>
+                  <h3 className="text-[19px] font-medium text-on-surface-strong">
+                    {item.title}
+                  </h3>
+                  <p className="mt-1.5 text-[16px] leading-[1.6] font-light">
+                    {item.text}
+                  </p>
+                </div>
+              </li>
+            ))}
+          </ol>
+        </section>
+
+        <section
+          id="inscription"
+          aria-labelledby="inscription-titre"
+          className="mt-20 grid scroll-mt-8 gap-10 rounded-[28px] bg-primary-container p-6 sm:mt-28 sm:p-12 md:grid-cols-[1fr_1.1fr]"
+        >
+          <div>
+            <h2
+              id="inscription-titre"
+              className="text-[30px] leading-tight font-medium tracking-[-0.02em] text-on-primary-container sm:text-[40px]"
+            >
+              Inscrivez-vous
+            </h2>
+            <p className="mt-4 text-[17px] leading-relaxed font-light text-on-primary-container/85">
+              {WEBINAR.date}, de {WEBINAR.time}, heure
+              de Paris. Inscription gratuite, ouverte jusqu’au début du
+              webinaire.
+            </p>
+            <ul className="mt-8 space-y-5">
+              {PRACTICAL.map((item) => (
+                <li key={item.title}>
+                  <p className="text-[16px] font-medium text-on-primary-container">
+                    {item.title}
+                  </p>
+                  <p className="mt-1 text-[15px] leading-relaxed font-light text-on-primary-container/85">
+                    {item.text}
+                  </p>
+                </li>
+              ))}
+            </ul>
+          </div>
+          <div className="rounded-2xl bg-surface p-6 shadow-[0_16px_40px_rgba(18,63,58,0.08)] sm:p-8">
+            <WebinarForm />
+          </div>
+        </section>
+
+        <footer className="mt-12 flex flex-wrap items-center justify-between gap-4 text-[15px] font-light text-on-surface-variant">
+          <span>
+            Pamoio, le suivi entre les séances.{" "}
+            <Link href="/fr/confidentialite" className="underline">
+              Confidentialité
+            </Link>
+          </span>
+          <Link href="/fr" className="font-normal text-primary hover:underline">
+            Découvrir Pamoio
+          </Link>
+        </footer>
+      </main>
+    </div>
+  );
+}
+
+function Fact({ label, value }: { label: string; value: string }) {
+  return (
+    <div className="rounded-2xl border border-white/15 px-5 py-4">
+      <dt className="text-[13px] text-on-ink/60">{label}</dt>
+      <dd className="mt-1 text-[17px] font-medium">{value}</dd>
+    </div>
+  );
+}
