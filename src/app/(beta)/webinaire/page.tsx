@@ -100,19 +100,24 @@ export default function WebinarPage() {
               <span className="text-[19px]">Pamoio</span>
             </Link>
             <span className="rounded-full border border-white/15 px-3 py-1 text-[13px] text-on-ink/75">
-              Webinaire gratuit
+              Webinaire
             </span>
           </div>
 
-          <p className="mt-16 font-mono text-[12px] tracking-[0.1em] text-accent uppercase sm:mt-24">
-            Pour les psychologues et psychiatres
+          <p className="mt-16 inline-flex items-center gap-2.5 rounded-full bg-accent px-4 py-1.5 text-[15px] font-medium text-ink sm:mt-24">
+            <span aria-hidden className="size-2 rounded-full bg-ink" />
+            Webinaire en ligne et gratuit
           </p>
-          <h1 className="mt-4 max-w-3xl text-[40px] leading-[1.05] font-medium tracking-[-0.03em] text-balance sm:text-[60px]">
+          <h1 className="mt-6 max-w-3xl text-[40px] leading-[1.05] font-medium tracking-[-0.03em] text-balance sm:text-[60px]">
+            <span className="block text-[22px] font-normal tracking-normal text-accent sm:text-[28px]">
+              Webinaire Pamoio
+            </span>
             {WEBINAR.title}
           </h1>
           <p className="mt-6 max-w-2xl text-[18px] leading-relaxed font-light text-on-ink/75 sm:text-[20px]">
-            {WEBINAR.subtitle} 45 minutes de contenu concret, une
-            démonstration en direct et vos questions.
+            Un webinaire de 45 minutes pour les psychologues et psychiatres :{" "}
+            {WEBINAR.subtitle.charAt(0).toLowerCase() + WEBINAR.subtitle.slice(1, -1)},
+            avec une démonstration en direct et vos questions.
           </p>
 
           <dl className="mt-10 grid max-w-2xl gap-3 sm:grid-cols-3">
@@ -184,7 +189,7 @@ export default function WebinarPage() {
               id="inscription-titre"
               className="text-[30px] leading-tight font-medium tracking-[-0.02em] text-on-primary-container sm:text-[40px]"
             >
-              Inscrivez-vous
+              Inscrivez-vous au webinaire
             </h2>
             <p className="mt-4 text-[17px] leading-relaxed font-light text-on-primary-container/85">
               {WEBINAR.date}, de {WEBINAR.time}, heure
