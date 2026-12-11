@@ -12,8 +12,8 @@ import { WebinarForm } from "./webinar-form";
 // pamoio.com/webinaire, faite pour être partagée (LinkedIn, e-mails).
 // Elle partage la mise en page sans en-tête de /beta. En français seulement.
 export const metadata: Metadata = {
-  title: `Webinaire Pamoio : ${WEBINAR.title.toLowerCase()}`,
-  description: `Webinaire gratuit pour les soignants, ${WEBINAR.label}. 45 minutes pour outiller le suivi de vos patients entre les séances, avec une démonstration de Pamoio.`,
+  title: `Webinaire Pamoio du ${WEBINAR.shortDate}`,
+  description: `Webinaire gratuit pour les soignants, ${WEBINAR.label}. 45 minutes pour outiller le suivi de vos patients entre les consultations, avec une démonstration de Pamoio.`,
   alternates: { canonical: "/webinaire" },
   openGraph: {
     type: "website",
@@ -52,7 +52,7 @@ const PRACTICAL = [
 const eventSchema = {
   "@context": "https://schema.org",
   "@type": "Event",
-  name: `Webinaire Pamoio : ${WEBINAR.title}`,
+  name: "Webinaire Pamoio",
   description: WEBINAR.subtitle,
   startDate: WEBINAR.startDate,
   endDate: WEBINAR.endDate,
@@ -215,7 +215,7 @@ export default function WebinarPage() {
 
         <footer className="mt-12 flex flex-wrap items-center justify-between gap-4 text-[15px] font-light text-on-surface-variant">
           <span>
-            Pamoio, le suivi entre les séances.{" "}
+            Pamoio, le suivi entre les consultations.{" "}
             <Link href="/fr/confidentialite" className="underline">
               Confidentialité
             </Link>
