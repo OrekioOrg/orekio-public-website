@@ -100,7 +100,7 @@ export default function WebinarPage() {
               <span className="text-[19px]">Pamoio</span>
             </Link>
             <span className="rounded-full border border-white/15 px-3 py-1 text-[13px] text-on-ink/75">
-              Webinaire
+              11 janvier, 19h
             </span>
           </div>
 
