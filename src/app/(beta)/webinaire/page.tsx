@@ -213,13 +213,7 @@ export default function WebinarPage() {
           </div>
         </section>
 
-        <footer className="mt-12 flex flex-wrap items-center justify-between gap-4 text-[15px] font-light text-on-surface-variant">
-          <span>
-            Pamoio, le suivi entre les consultations.{" "}
-            <Link href="/fr/confidentialite" className="underline">
-              Confidentialité
-            </Link>
-          </span>
+        <footer className="mt-12 flex flex-wrap items-center justify-end gap-4 text-[15px] font-light text-on-surface-variant">
           <Link href="/fr" className="font-normal text-primary hover:underline">
             Découvrir Pamoio
           </Link>
