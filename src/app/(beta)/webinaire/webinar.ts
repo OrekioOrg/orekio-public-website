@@ -2,7 +2,7 @@
 // fichier .ics de public/webinaire/.
 export const WEBINAR = {
   title: "Ce qui se passe entre deux séances",
-  subtitle: "Outiller le suivi de vos patients sans y passer vos soirées.",
+  subtitle: "Outiller le suivi de vos patients entre les consultations.",
   /** Date et heure de Paris, en toutes lettres. */
   date: "Lundi 11 janvier 2027",
   time: "19h00 à 19h45",
