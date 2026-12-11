@@ -190,8 +190,8 @@ export function WebinarForm() {
         </button>
       </div>
       <p className="mt-3 text-[13px] leading-relaxed font-light text-on-surface-variant">
-        Votre adresse sert uniquement à vous envoyer le lien, le rappel et le
-        replay. Ne mentionnez aucune information sur vos patients.
+        Votre adresse sert uniquement à vous envoyer le lien de connexion et
+        le rappel.
       </p>
       <p role="alert" className="mt-3 text-[15px] leading-relaxed empty:mt-0">
         {status === "error" || status === "tooMany" ? (

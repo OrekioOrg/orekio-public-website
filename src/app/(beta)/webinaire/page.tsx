@@ -3,6 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { basePath } from "@/base-path";
 import { JsonLd } from "@/components/json-ld";
+import { BrowserFrame, PhoneFrame } from "@/components/product-frames";
 import { SITE_URL } from "@/site";
 import { WEBINAR } from "./webinar";
 import { WebinarForm } from "./webinar-form";
@@ -45,14 +46,6 @@ const PRACTICAL = [
   {
     title: "En ligne et gratuit",
     text: "Le lien de connexion vous est envoyé par e-mail après votre inscription, puis rappelé la veille.",
-  },
-  {
-    title: "Replay pour tous les inscrits",
-    text: "La session est enregistrée. Vous recevez le replay même si vous ne pouvez pas venir en direct.",
-  },
-  {
-    title: "Aucune donnée patient",
-    text: "La démonstration se fait sur un compte fictif. Merci de ne partager dans le chat aucune information permettant d’identifier un patient.",
   },
 ];
 
@@ -131,6 +124,34 @@ export default function WebinarPage() {
       </header>
 
       <main className="mx-auto max-w-5xl px-4 py-16 sm:px-8 sm:py-24">
+        {/* Ce que montre la démonstration : l'outil du praticien, l'app du patient. */}
+        <section aria-label="Aperçu de Pamoio" className="mb-20 sm:mb-28">
+          <div className="relative">
+          <div className="overflow-hidden rounded-[28px] bg-primary-container px-[5%] pt-[5%] pb-[16%] sm:pb-[5%]">
+            <BrowserFrame
+              src="praticien-vue-ensemble.png"
+              alt="L’outil du praticien sur ordinateur : vue d’ensemble d’un patient de démonstration"
+              intrinsic={[1600, 1000]}
+              className="w-full sm:w-[82%]"
+            />
+          </div>
+          <div className="absolute right-[4%] -bottom-[6%] w-[30%] max-w-[200px] sm:right-[5%] sm:bottom-[6%] sm:w-[22%]">
+            {/* `!w-full` : la largeur suit le cadre ci-dessus, pas la largeur fixe du composant. */}
+            <PhoneFrame
+              src="accueil-patient.png"
+              alt="L’application du patient sur téléphone : écran d’accueil"
+              width={200}
+              intrinsic={[720, 1468]}
+              className="!w-full"
+            />
+          </div>
+          </div>
+          <div className="mt-6 flex flex-wrap gap-x-8 gap-y-1 text-[15px] text-on-surface-variant">
+            <span>Sur ordinateur : l’outil du praticien</span>
+            <span>Sur téléphone : l’application du patient</span>
+          </div>
+        </section>
+
         <section aria-labelledby="programme">
           <h2
             id="programme"
