@@ -15,9 +15,10 @@ const ibmPlexMono = IBM_Plex_Mono({
   weight: ["400", "500"],
 });
 
-// Root layout for /beta, the test path handed to beta testers. It lives
-// outside app/[lang] so the short URL pamoio.com/beta works as-is, and it
-// has no site header/footer: the page stands alone, like the printed
+// Root layout for /beta (the test path handed to beta testers) and
+// /webinaire (the webinar sign-up page). It lives
+// outside app/[lang] so the short URLs pamoio.com/beta and /webinaire work
+// as-is, and it has no site header/footer: the page stands alone, like the printed
 // infographic it replaces. French only, so <html lang="fr">.
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
