@@ -159,20 +159,24 @@ export default function WebinarPage() {
           >
             Au programme
           </h2>
-          <ol className="mt-10 grid gap-x-10 gap-y-8 md:grid-cols-2">
-            {PROGRAM.map((item, i) => (
-              <li key={item.title} className="flex gap-5">
-                <span className="flex size-11 shrink-0 items-center justify-center rounded-full border border-primary/25 text-[18px] font-light text-primary">
-                  {i + 1}
-                </span>
-                <div>
-                  <h3 className="text-[19px] font-medium text-on-surface-strong">
-                    {item.title}
-                  </h3>
-                  <p className="mt-1.5 text-[16px] leading-[1.6] font-light">
-                    {item.text}
-                  </p>
-                </div>
+          {/* Une frise verticale : un point par étape, reliés par une ligne. */}
+          <ol className="relative mt-10 grid max-w-2xl gap-8">
+            <span
+              aria-hidden
+              className="absolute top-2 bottom-2 left-[7px] w-px bg-primary/25"
+            />
+            {PROGRAM.map((item) => (
+              <li key={item.title} className="relative pl-9">
+                <span
+                  aria-hidden
+                  className="absolute top-0.5 left-0 size-[15px] rounded-full border-[3px] border-surface bg-primary ring-1 ring-primary/30"
+                />
+                <h3 className="text-[19px] font-medium text-on-surface-strong">
+                  {item.title}
+                </h3>
+                <p className="mt-1.5 text-[16px] leading-[1.6] font-light">
+                  {item.text}
+                </p>
               </li>
             ))}
           </ol>
