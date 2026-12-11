@@ -3,7 +3,7 @@
 import { useEffect, useState, useSyncExternalStore } from "react";
 import { basePath } from "@/base-path";
 import { DEMO_FORM } from "@/integrations";
-import { WEBINAR } from "./webinar";
+import { GOOGLE_CALENDAR_URL, WEBINAR } from "./webinar";
 
 type Status = "idle" | "sending" | "sent" | "error" | "tooMany";
 
@@ -102,13 +102,23 @@ export function WebinarForm() {
           Nous vous enverrons le lien de connexion à {sentTo} avant le
           webinaire, puis un rappel la veille.
         </p>
-        <a
-          href={`${basePath}${WEBINAR.ics}`}
-          download
-          className="mt-6 inline-flex h-12 items-center rounded-lg bg-primary px-6 text-[15px] font-medium text-on-primary transition-opacity hover:opacity-90"
-        >
-          Ajouter à mon agenda
-        </a>
+        <div className="mt-6 flex flex-wrap gap-3">
+          <a
+            href={GOOGLE_CALENDAR_URL}
+            target="_blank"
+            rel="noopener"
+            className="inline-flex h-12 items-center rounded-lg bg-primary px-6 text-[15px] font-medium text-on-primary transition-opacity hover:opacity-90"
+          >
+            Ajouter à Google Agenda
+          </a>
+          <a
+            href={`${basePath}${WEBINAR.ics}`}
+            download
+            className="inline-flex h-12 items-center rounded-lg border border-outline px-6 text-[15px] font-medium text-on-surface-strong transition-colors hover:bg-primary-container"
+          >
+            Autre agenda (Apple, Outlook)
+          </a>
+        </div>
         <p className="mt-6 text-[15px] leading-relaxed font-light text-on-surface-variant">
           Un confrère pourrait être intéressé&nbsp;? Transmettez-lui
           simplement l’adresse pamoio.com/webinaire.
