@@ -12,7 +12,7 @@ import { WebinarForm } from "./webinar-form";
 // Elle partage la mise en page sans en-tête de /beta. En français seulement.
 export const metadata: Metadata = {
   title: `Webinaire Pamoio : ${WEBINAR.title.toLowerCase()}`,
-  description: `Webinaire gratuit pour les psychologues et psychiatres, ${WEBINAR.label}. 45 minutes pour outiller le suivi de vos patients entre les séances, avec une démonstration de Pamoio.`,
+  description: `Webinaire gratuit pour les soignants, ${WEBINAR.label}. 45 minutes pour outiller le suivi de vos patients entre les séances, avec une démonstration de Pamoio.`,
   alternates: { canonical: "/webinaire" },
   openGraph: {
     type: "website",
@@ -109,13 +109,10 @@ export default function WebinarPage() {
             Webinaire en ligne et gratuit
           </p>
           <h1 className="mt-6 max-w-3xl text-[40px] leading-[1.05] font-medium tracking-[-0.03em] text-balance sm:text-[60px]">
-            <span className="block text-[22px] font-normal tracking-normal text-accent sm:text-[28px]">
-              Webinaire Pamoio
-            </span>
             {WEBINAR.title}
           </h1>
           <p className="mt-6 max-w-2xl text-[18px] leading-relaxed font-light text-on-ink/75 sm:text-[20px]">
-            Un webinaire de 45 minutes pour les psychologues et psychiatres :{" "}
+            45 minutes pour les soignants :{" "}
             {WEBINAR.subtitle.charAt(0).toLowerCase() + WEBINAR.subtitle.slice(1, -1)},
             avec une démonstration en direct et vos questions.
           </p>

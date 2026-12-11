@@ -23,6 +23,6 @@ export const GOOGLE_CALENDAR_URL =
     dates: "20270111T180000Z/20270111T184500Z",
     ctz: "Europe/Paris",
     details:
-      "Webinaire gratuit de 45 minutes pour les psychologues et psychiatres. Le lien de connexion vous est envoyé par e-mail. Informations : https://pamoio.com/webinaire",
+      "Webinaire gratuit de 45 minutes pour les soignants. Le lien de connexion vous est envoyé par e-mail. Informations : https://pamoio.com/webinaire",
     location: "En ligne",
   }).toString();
