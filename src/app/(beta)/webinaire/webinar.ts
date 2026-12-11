@@ -1,8 +1,8 @@
 // Le prochain webinaire. Pour une nouvelle session, changer ces valeurs et le
 // fichier .ics de public/webinaire/.
 export const WEBINAR = {
-  title: "Ce qui se passe entre deux séances",
-  subtitle: "Outiller le suivi de vos patients sans y passer vos soirées.",
+  title: "Découvrez Pamoio en direct",
+  subtitle: "Outiller le suivi de vos patients entre les consultations.",
   /** Date et heure de Paris, en toutes lettres. */
   date: "Lundi 11 janvier 2027",
   time: "19h00 à 19h45",
@@ -19,10 +19,10 @@ export const GOOGLE_CALENDAR_URL =
   "https://calendar.google.com/calendar/render?" +
   new URLSearchParams({
     action: "TEMPLATE",
-    text: `Webinaire Pamoio : ${WEBINAR.title}`,
+    text: "Webinaire Pamoio",
     dates: "20270111T180000Z/20270111T184500Z",
     ctz: "Europe/Paris",
     details:
-      "Webinaire gratuit de 45 minutes pour les psychologues et psychiatres. Le lien de connexion vous est envoyé par e-mail. Informations : https://pamoio.com/webinaire",
+      "Webinaire gratuit de 45 minutes pour les soignants. Le lien de connexion vous est envoyé par e-mail. Informations : https://pamoio.com/webinaire",
     location: "En ligne",
   }).toString();
