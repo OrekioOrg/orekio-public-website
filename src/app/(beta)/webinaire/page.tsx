@@ -29,7 +29,7 @@ export const metadata: Metadata = {
 
 const PROGRAM = [
   {
-    title: "Ce qui se perd entre deux consultations",
+    title: "Genèse",
     text: "Exercices non faits, ressenti oublié, moments difficiles non signalés : ce qui échappe au suivi, à partir d’un cas concret.",
   },
   {
