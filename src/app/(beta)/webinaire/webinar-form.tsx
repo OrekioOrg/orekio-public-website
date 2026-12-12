@@ -50,13 +50,6 @@ export function WebinarForm() {
     const read = (key: string) => String(data.get(key) ?? "").trim();
     const email = read("email");
     const question = read("question");
-    // Le préfixe permet à l'équipe de distinguer une inscription d'une demande de démo.
-    const message = [
-      `[Inscription webinaire] ${WEBINAR.label}`,
-      question ? `Question : ${question}` : "",
-    ]
-      .filter(Boolean)
-      .join("\n");
     setStatus("sending");
     try {
       const response = await fetch(DEMO_FORM.endpoint, {
@@ -66,7 +59,9 @@ export function WebinarForm() {
           name: read("name"),
           email,
           profession: read("profession"),
-          message,
+          // `topic` : l'API envoie l'inscription à l'équipe et la confirmation à la personne.
+          topic: "webinar",
+          ...(question ? { message: question } : {}),
           website: read("website"),
         }),
         signal: AbortSignal.timeout(SEND_TIMEOUT_MS),
