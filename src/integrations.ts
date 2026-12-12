@@ -58,7 +58,7 @@ export const HOME_VIDEO: Partial<
   fr: {
     src: "/video/pamoio-presentation.mp4",
     poster: "/video/pamoio-presentation.jpg",
-    uploadDate: "2026-12-08",
+    uploadDate: "2026-12-12",
     duration: "PT1M2S",
   },
 };
